@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+  <judgment name="judgment" contains="originalVersion">
+    <meta>
+      <identification source="#repo-generator">
+        <FRBRWork>
+          <FRBRthis value="/akn/il/judgment/rlc-tel-aviv/2018-02-01/tel-aviv-regional-labour-court-31647-02-18-michlalot-reform/!main" />
+          <FRBRuri value="/akn/il/judgment/rlc-tel-aviv/2018-02-01/tel-aviv-regional-labour-court-31647-02-18-michlalot-reform" />
+          <FRBRdate date="2018-02-01" name="filedMonth" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRcountry value="il" />
+          <FRBRsubtype value="judgment" />
+          <FRBRnumber value="ס&quot;ק 31647-02-18" />
+          <FRBRname value="ההליך בעניין איחוד המכללות" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/il/judgment/rlc-tel-aviv/2018-02-01/tel-aviv-regional-labour-court-31647-02-18-michlalot-reform/heb@/!main" />
+          <FRBRuri value="/akn/il/judgment/rlc-tel-aviv/2018-02-01/tel-aviv-regional-labour-court-31647-02-18-michlalot-reform/heb@" />
+          <FRBRdate date="2018-02-01" name="filedMonth" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRlanguage language="heb" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/il/judgment/rlc-tel-aviv/2018-02-01/tel-aviv-regional-labour-court-31647-02-18-michlalot-reform/heb@/!main.xml" />
+          <FRBRuri value="/akn/il/judgment/rlc-tel-aviv/2018-02-01/tel-aviv-regional-labour-court-31647-02-18-michlalot-reform/heb@/!main.xml" />
+          <FRBRdate date="2026-08-27" name="generation" />
+          <FRBRauthor href="#repo-generator" as="#editor" />
+          <FRBRformat value="xml" />
+        </FRBRManifestation>
+      </identification>
+      <lifecycle source="#repo-generator">
+        <eventRef eId="e_filedMonth" date="2018-02-01" source="#repo-generator" type="generation" />
+      </lifecycle>
+      <references source="#repo-generator">
+        <TLCOrganization eId="repo-generator" href="/ontology/organization/repo/akn-corpus" showAs="tools/akn_corpus.py" />
+        <TLCOrganization eId="court" href="/ontology/organization/il/regional-labour-court-tel-aviv" showAs="בית הדין האזורי לעבודה בתל אביב" />
+        <TLCRole eId="author" href="/ontology/role/author" showAs="מחבר" />
+        <TLCRole eId="editor" href="/ontology/role/editor" showAs="עורך" />
+      </references>
+      <proprietary source="#repo-generator" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+        <repo:provenance>
+          <repo:uriScheme>REPO-LOCAL CONVENTION. Israel has no official Akoma Ntoso country namespace or URI registry; these /akn/il/... names were coined in this repository and are not citable outside it.</repo:uriScheme>
+          <repo:prose tier="none" reason="not-held">The ruling's text is not held. The document is its identity — court, case number, date, parties — and the sources it was read from; repo:source names each and what was read there.</repo:prose>
+          <repo:date precision="month">the month the case number says the case was opened; no ruling's date is held</repo:date>
+        </repo:provenance>
+        <repo:corpus>
+          <repo:citedBy href="/akn/il/act/collectiveAgreement/2019-01-21/2019-01-21-teachers-michlalot-reform-amendment/!main#art_11__para_e" />
+        </repo:corpus>
+      </proprietary>
+    </meta>
+    <header repo:from="grammar/judgments.toml">
+      <p><courtType refersTo="#court">בית הדין האזורי לעבודה בתל אביב</courtType>
+      </p>
+      <p><docNumber>ס"ק 31647-02-18</docNumber>
+      </p>
+    </header>
+    <judgmentBody>
+      <introduction>
+        <hcontainer eId="hc_1" name="text" repo:empty="true" />
+      </introduction>
+    </judgmentBody>
+  </judgment>
+</akomaNtoso>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+  <judgment name="judgment" contains="originalVersion">
+    <meta>
+      <identification source="#repo-generator">
+        <FRBRWork>
+          <FRBRthis value="/akn/il/judgment/supreme/2007-06-17/supreme-court-11163-03-national-priority-areas-implementation/!main" />
+          <FRBRuri value="/akn/il/judgment/supreme/2007-06-17/supreme-court-11163-03-national-priority-areas-implementation" />
+          <FRBRdate date="2007-06-17" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRcountry value="il" />
+          <FRBRsubtype value="judgment" />
+          <FRBRnumber value="בג&quot;ץ 11163/03" />
+          <FRBRname value="ועדת המעקב העליונה לענייני הערבים בישראל נ' ראש הממשלה – מועד יישום פסק הדין בעניין אזורי עדיפות לאומית" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/il/judgment/supreme/2007-06-17/supreme-court-11163-03-national-priority-areas-implementation/heb@/!main" />
+          <FRBRuri value="/akn/il/judgment/supreme/2007-06-17/supreme-court-11163-03-national-priority-areas-implementation/heb@" />
+          <FRBRdate date="2007-06-17" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRlanguage language="heb" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/il/judgment/supreme/2007-06-17/supreme-court-11163-03-national-priority-areas-implementation/heb@/!main.xml" />
+          <FRBRuri value="/akn/il/judgment/supreme/2007-06-17/supreme-court-11163-03-national-priority-areas-implementation/heb@/!main.xml" />
+          <FRBRdate date="2026-08-27" name="generation" />
+          <FRBRauthor href="#repo-generator" as="#editor" />
+          <FRBRformat value="xml" />
+        </FRBRManifestation>
+      </identification>
+      <lifecycle source="#repo-generator">
+        <eventRef eId="e_judgment" date="2007-06-17" source="#repo-generator" type="generation" />
+      </lifecycle>
+      <workflow source="#repo-generator">
+        <step date="2007-06-17" by="#court" refersTo="#step_1" />
+        <step date="2007-06-17" by="#court" refersTo="#step_2" />
+      </workflow>
+      <analysis source="#repo-generator">
+        <judicial>
+          <result type="decide" />
+          <applies eId="jarg_1">
+            <source href="/akn/il/judgment/supreme/2007-06-17/supreme-court-11163-03-national-priority-areas-implementation/!main" />
+            <destination href="/akn/il/judgment/supreme/2006-02-27/supreme-court-11163-03-national-priority-areas/!main" />
+          </applies>
+        </judicial>
+      </analysis>
+      <references source="#repo-generator">
+        <TLCOrganization eId="repo-generator" href="/ontology/organization/repo/akn-corpus" showAs="tools/akn_corpus.py" />
+        <TLCOrganization eId="court" href="/ontology/organization/il/supreme-court" showAs="בית המשפט העליון" />
+        <TLCOrganization eId="arab-follow-up-committee" href="/ontology/organization/il/high-follow-up-committee-arab-citizens" showAs="ועדת המעקב העליונה לענייני הערבים בישראל" />
+        <TLCOrganization eId="party_2" href="/ontology/party/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation/2" showAs="ועדת המעקב העליונה לענייני החינוך הערבי בישראל" />
+        <TLCOrganization eId="party_3" href="/ontology/party/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation/3" showAs="עדאלה - המרכז המשפטי לזכויות המיעוט הערבי בישראל" />
+        <TLCOrganization eId="party_4" href="/ontology/party/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation/4" showAs="אורט ישראל" />
+        <TLCOrganization eId="party_5" href="/ontology/party/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation/5" showAs="רשת עמל 1 בע&quot;מ" />
+        <TLCOrganization eId="party_6" href="/ontology/party/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation/6" showAs="נשי עמי&quot;ת" />
+        <TLCOrganization eId="local-government" href="/ontology/organization/il/local-government-centre" showAs="מרכז השלטון המקומי" />
+        <TLCOrganization eId="state-israel" href="/ontology/organization/il/state" showAs="מדינת ישראל" />
+        <TLCOrganization eId="moe" href="/ontology/organization/il/education-ministry" showAs="משרד החינוך" />
+        <TLCRole eId="role-mankal" href="/ontology/role/il/mankal" showAs="מנכ&quot;ל" />
+        <TLCRole eId="role-rosh-hamemshala" href="/ontology/role/il/rosh-hamemshala" showAs="ראש הממשלה" />
+        <TLCPerson eId="p_7d95380d" href="/ontology/person/il/7d95380d" showAs="ד' ביניש" />
+        <TLCPerson eId="p_fdb42be5" href="/ontology/person/il/fdb42be5" showAs="א' ריבלין" />
+        <TLCPerson eId="p_1f77367b" href="/ontology/person/il/1f77367b" showAs="א' פרוקצ'יה" />
+        <TLCPerson eId="p_21d10f58" href="/ontology/person/il/21d10f58" showAs="רפיק חסן ג'בארין" />
+        <TLCPerson eId="p_9606e6b2" href="/ontology/person/il/9606e6b2" showAs="אילן גולדשמידט" />
+        <TLCPerson eId="p_6c96ec03" href="/ontology/person/il/6c96ec03" showAs="הדס בן נפתלי" />
+        <TLCPerson eId="p_489de219" href="/ontology/person/il/489de219" showAs="נעה בן אריה" />
+        <TLCPerson eId="p_328abe73" href="/ontology/person/il/328abe73" showAs="דנה בריסקמן" />
+        <TLCPerson eId="p_ae7ebf72" href="/ontology/person/il/ae7ebf72" showAs="אילאיל אמיר" />
+        <TLCProcess eId="step_1" href="/ontology/process/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation/step-1" showAs="ישיבה" />
+        <TLCProcess eId="step_2" href="/ontology/process/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation/step-2" showAs="מתן ההחלטה" />
+        <TLCRole eId="petitioner" href="/ontology/role/petitioner" showAs="העותר" />
+        <TLCRole eId="respondent" href="/ontology/role/respondent" showAs="המשיב" />
+        <TLCRole eId="judge" href="/ontology/role/judge" showAs="שופט" />
+        <TLCRole eId="lawyer" href="/ontology/role/lawyer" showAs="עורך דין" />
+        <TLCRole eId="author" href="/ontology/role/author" showAs="מחבר" />
+        <TLCRole eId="editor" href="/ontology/role/editor" showAs="עורך" />
+      </references>
+      <proprietary source="#repo-generator" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+        <repo:provenance>
+          <repo:uriScheme>REPO-LOCAL CONVENTION. Israel has no official Akoma Ntoso country namespace or URI registry; these /akn/il/... names were coined in this repository and are not citable outside it.</repo:uriScheme>
+          <repo:prose tier="reading">A verbatim reading of the ruling's pages, made in one pass by a model from the PDF's page images and checked by no person. The reading is the file named in repo:source; its marks (parties, judges, public representatives, lawyers, dates, references to the corpus) and its division into AKN's blocks are the reading's, not the court's.</repo:prose>
+          <repo:date precision="day">the ruling's own date</repo:date>
+          <repo:source path="reference/judgments/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation.pdf" kind="pdf" sha256="9fd72fb70db5e53d25000784ad6249c2ea2f1162d7a18c276097c7ebfc91dbe7" />
+          <repo:source path="reference/judgments/2007-06-17_supreme-court_11163-03_national-priority-areas-implementation.md" sha256="6a4467156675f7c3519895953ebe2a3f909588ffb366df2571248e21bf552a6f" kind="reading" read="one pass from the faxed scan's page images (no text layer); no person has checked it" />
+          <repo:source url="https://www.adalah.org/uploads/oldfiles/Public/file/11163%20adifut%20d.pdf" read="full" />
+        </repo:provenance>
+        <repo:corpus>
+          <repo:sameMatter href="/akn/il/doc/takanon/2026-06-01/takanon-sherut-ovdei-horaa/!main#chp_1א___sec_1_15" />
+        </repo:corpus>
+      </proprietary>
+    </meta>
+    <header>
+      <p><courtType refersTo="#court">בבית המשפט העליון בשבתו כבית משפט גבוה לצדק</courtType>
+      </p>
+      <p><docNumber>בג"ץ 11163/03</docNumber>
+      </p>
+      <p><docketNumber>בג"ץ 5007/07</docketNumber>
+      </p>
+      <p>בפני: כבוד הנשיאה <judge refersTo="#p_7d95380d" as="#judge">ד' ביניש</judge>
+      </p>
+      <p>כבוד המשנה לנשיאה <judge refersTo="#p_fdb42be5" as="#judge">א' ריבלין</judge>
+      </p>
+      <p>כבוד השופטת <judge refersTo="#p_1f77367b" as="#judge">א' פרוקצ'יה</judge>
+      </p>
+      <p>העותרים ב<inline name="caseCitation">בג"ץ 11163/03</inline>:</p>
+      <p>1. <party refersTo="#arab-follow-up-committee" as="#petitioner">ועדת המעקב העליונה לענייני הערבים בישראל</party>
+      </p>
+      <p>2. <party refersTo="#party_2" as="#petitioner">ועדת המעקב העליונה לענייני החינוך הערבי בישראל</party>
+      </p>
+      <p>3. <party refersTo="#party_3" as="#petitioner">עדאלה - המרכז המשפטי לזכויות המיעוט הערבי בישראל</party>
+      </p>
+      <p>העותרים ב<inline name="caseCitation">בג"ץ 5007/07</inline>:</p>
+      <p>1. <party refersTo="#party_4" as="#petitioner">אורט ישראל</party>
+      </p>
+      <p>2. <party refersTo="#party_5" as="#petitioner">רשת עמל 1 בע"מ</party>
+      </p>
+      <p>3. <party refersTo="#party_6" as="#petitioner">נשי עמי"ת</party>
+      </p>
+      <p>4. <party refersTo="#local-government" as="#petitioner">מרכז השלטון המקומי בישראל</party>
+      </p>
+      <p>נ ג ד</p>
+      <p>המשיב ב<inline name="caseCitation">בג"ץ 11163/03</inline>: <party refersTo="#role-rosh-hamemshala" as="#respondent">ראש ממשלת ישראל</party>
+      </p>
+      <p>המשיבה ב<inline name="caseCitation">בג"ץ 5007/07</inline>: <party refersTo="#state-israel" as="#respondent">מדינת ישראל – משרד החינוך</party>
+      </p>
+      <p>עתירות למתן צו על תנאי</p>
+      <p>תאריך הישיבה: <date date="2007-06-17">א' בתמוז התשס"ז (17.06.2007)</date>
+      </p>
+      <p>בשם העותרים ב<inline name="caseCitation">בג"ץ 11163/03</inline>: עו"ד <lawyer refersTo="#p_21d10f58" for="#arab-follow-up-committee" as="#lawyer">רפיק חסן ג'בארין</lawyer>
+      </p>
+      <p>בשם העותרים 1-3 ב<inline name="caseCitation">בג"ץ 5007/07</inline>: עו"ד <lawyer refersTo="#p_9606e6b2" for="#party_4" as="#lawyer">אילן גולדשמידט</lawyer>; עו"ד <lawyer refersTo="#p_6c96ec03" for="#party_4" as="#lawyer">הדס בן נפתלי</lawyer>
+      </p>
+      <p>בשם העותר 4 ב<inline name="caseCitation">בג"ץ 5007/07</inline>: עו"ד <lawyer refersTo="#p_489de219" for="#local-government" as="#lawyer">נעה בן אריה</lawyer>
+      </p>
+      <p>בשם המשיב ב<inline name="caseCitation">בג"ץ 11163/03</inline> והמשיבה ב<inline name="caseCitation">בג"ץ 5007/07</inline>: עו"ד <lawyer refersTo="#p_328abe73" for="#role-rosh-hamemshala" as="#lawyer">דנה בריסקמן</lawyer>; עו"ד <lawyer refersTo="#p_ae7ebf72" for="#role-rosh-hamemshala" as="#lawyer">אילאיל אמיר</lawyer>
+      </p>
+    </header>
+    <judgmentBody>
+      <introduction>
+        <hcontainer eId="hcont_1" name="part">
+          <heading><docType>החלטה</docType>
+          </heading>
+          <content>
+            <p>הדיון שהתקיים היום לפנינו נסב על מועד יישומו של <ref href="/akn/il/judgment/supreme/2006-02-27/supreme-court-11163-03-national-priority-areas">פסק הדין שניתן בבג"ץ 11163/03</ref> ובו הוחלט על ביטול החלטת הממשלה שקבעה את אזורי העדיפות הלאומית במתכונת שהיתה קבועה ובהיעדר חקיקה שקבעה את הבסיס הנורמטיבי לקביעת ההסדר של אזורי עדיפות לאומית, וזאת בתחום החינוך.</p>
+          </content>
+        </hcontainer>
+      </introduction>
+      <background>
+        <p><organization eId="org_1" refersTo="#moe">משרד החינוך</organization> פרש בפנינו תכנית לשינוי הקריטריונים למתן הטבות בחינוך שלא על פי מפת אזורי העדיפות הלאומית שבוטלה. על פי התכנית מציע המשרד מתווה הדרגתי של החלת קריטריונים חדשים שמבוססים על מספר קוים מנחים ובהם חלוקת ישובים על פי מצבם הסוציו-אקונומי. <role eId="rol_2" refersTo="#role-mankal">מנכ"ל</role> <organization eId="org_3" refersTo="#moe">משרד החינוך</organization> התייצב בפנינו היום והצביע על המאמץ שהושקע <organization eId="org_4" refersTo="#moe">במשרד החינוך</organization> להכנת המתווה החדש. בין הנימוקים שציין המנכ"ל שהביאו לעיכוב תוכנית השינויים עמד על אופיה של השנה בה נעשתה העבודה, שנה שהייתה מיוחדת עקב הצורך להנהיג תוכנית שיקום ביישובי הצפון ועוטף עזה.</p>
+      </background>
+      <motivation>
+        <p>במצב שנוצר אנו מצויים היום, ערב סיום שנת הלימודים ובמועד בו יש לקבוע כבר עתה את מתכונת הקיצוצים או ההטבות שיתקיימו בשנת הלימודים הבאה. מקובל עלינו, ואף העותרים אינם חולקים על כך, כי ביטול הפערים בחינוך והאפליה של המגזר הערבי בתחום החינוך אינו יכול להיעשות באחת, ולא על חשבון ישובים אחרים במגזר היהודי שיש להם אינטרס הסתמכות מוגן בתוכניות העבודה הנוכחיות שלהן. גישתנו זו אף באה לידי ביטוי ב<ref href="/akn/il/judgment/supreme/2006-02-27/supreme-court-11163-03-national-priority-areas">פסק הדין שניתן על ידינו בעתירה בבג"ץ 11163/03</ref>. עם זאת, גם אם יש ליישם את התוכנית על פי מדרג מתוכנן מראש, לא נחה דעתנו שנעשה כל שניתן מצד הממשלה ליישם את פסק הדין לשם צמצום הפערים תוך זמן סביר. יש לעשות מאמץ לגבש תוכנית שלא תפגע באופן בלתי מידתי בישובים שנהנו עד כה מההסדר הקודם ועם זאת תביא בחשבון את הצורך בהשוואת ההטבות בחינוך בתקופה הנראית לעין.</p>
+      </motivation>
+      <decision>
+        <p>לאחר ששמענו את טענות הצדדים בשתי העתירות שלפנינו באנו למסקנה כי במועד הנוכחי יש לאפשר את יישום התוכנית של <organization eId="org_5" refersTo="#moe">משרד החינוך</organization> לשנה הקרובה, ובכך ניתנת <organization eId="org_6" refersTo="#moe">למשרד החינוך</organization> הדחייה המבוקשת על ידו לתקופת השנה הבאה. בהתאם לכך אף מתקבלת הודעת <role eId="rol_7" refersTo="#role-mankal">מנכ"ל</role> <organization eId="org_8" refersTo="#moe">משרד החינוך</organization> כי לא יהיה צורך לממש את הודעות הפיטורין שנשלחו למורים תוך שימוש בטענה כי פיטורין אלה מתחייבים מ<ref href="/akn/il/judgment/supreme/2006-02-27/supreme-court-11163-03-national-priority-areas">פסק הדין שניתן בבג"ץ 11163/03</ref>.</p>
+        <p>במהלך התקופה שעד לתחילת שנת הלימודים יבואו אנשי <organization eId="org_9" refersTo="#moe">משרד החינוך</organization> בדברים עם נציג העותרים ב<inline name="caseCitation">בג"ץ 11163/03</inline> וכן עם נציגי העותרים ב<inline name="caseCitation">בג"ץ 5007/07</inline>, ואף עם רשויות שלא עתרו שהתכנית לשנה הבאה אמורה להשפיע על תקציביהן ועבודתן, ויציגו להם את הפרטים שהם מבקשים ליישם, בקיצוץ מצד אחד ובהטבות מצד אחר. עד ליום <date date="2007-12-01">1.12.2007</date> יגישו המשיבים הודעה מעדכנת ביחס להסדרים שהושגו, אם בהסכמה ואם על פי תכנית עבודה חדשה, והעותרים יוכלו להגיש תגובה על ההודעה בתוך עשרה ימים מקבלת הודעת המשיבים.</p>
+        <p>במתן הדחייה המבוקשת למשך שנת הלימודים הבאה התחשבנו באילוצים המעורבים בהכנת תכנית היישום, ואיננו רואים כי עלינו לבחון את התכנית לגופה במסגרת הדיון ביישום <ref href="/akn/il/judgment/supreme/2006-02-27/supreme-court-11163-03-national-priority-areas">פסק הדין בעתירה 11163/03</ref>.</p>
+        <p>לאחר קבלת הודעות הצדדים, נחליט אם יש מקום לקיים דיון נוסף בפנינו ביחס למועדי היישום, אף כי נקווה כי דיון כזה יתייתר.</p>
+      </decision>
+    </judgmentBody>
+    <conclusions>
+      <p>ניתנה היום, <docDate date="2007-06-17">א' בתמוז התשס"ז (17.06.2007)</docDate>, בפני באי-כוח הצדדים.</p>
+      <p><role refersTo="#judge">ה נ ש י א ה</role>
+      </p>
+      <p><role refersTo="#judge">המשנה לנשיאה</role>
+      </p>
+      <p><role refersTo="#judge">ש ו פ ט ת</role>
+      </p>
+    </conclusions>
+  </judgment>
+</akomaNtoso>

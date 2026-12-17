@@ -1,0 +1,979 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+  <judgment name="judgment" contains="originalVersion">
+    <meta>
+      <identification source="#repo-generator">
+        <FRBRWork>
+          <FRBRthis value="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips/!main" />
+          <FRBRuri value="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips" />
+          <FRBRdate date="2021-11-21" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRcountry value="il" />
+          <FRBRsubtype value="judgment" />
+          <FRBRnumber value="ס&quot;ק 48034-04-18" />
+          <FRBRname value="ארגון המורים נ' עיריית אילת ומשרד החינוך – שעות עבודה ב&quot;מסע ישראלי&quot;" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips/heb@/!main" />
+          <FRBRuri value="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips/heb@" />
+          <FRBRdate date="2021-11-21" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRlanguage language="heb" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips/heb@/!main.xml" />
+          <FRBRuri value="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips/heb@/!main.xml" />
+          <FRBRdate date="2026-08-27" name="generation" />
+          <FRBRauthor href="#repo-generator" as="#editor" />
+          <FRBRformat value="xml" />
+        </FRBRManifestation>
+      </identification>
+      <lifecycle source="#repo-generator">
+        <eventRef eId="e_judgment" date="2021-11-21" source="#repo-generator" type="generation" />
+      </lifecycle>
+      <analysis source="#repo-generator">
+        <judicial>
+          <result type="dismiss" />
+          <applies eId="jarg_1">
+            <source href="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips/!main" />
+            <destination href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21" />
+          </applies>
+          <applies eId="jarg_2">
+            <source href="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips/!main" />
+            <destination href="/akn/il/act/collectiveAgreement/1998-09-08/1998-09-08-oz-latmura-out-of-school-activity-livui-tiyulim-gmul/!main" />
+          </applies>
+          <applies eId="jarg_3">
+            <source href="/akn/il/judgment/rlc-beer-sheva/2021-11-21/beer-sheva-regional-labour-court-48034-04-18-eilat-trips/!main" />
+            <destination href="/akn/il/act/collectiveAgreement/2014-06-26/2014-06-26-oz-latmura-bagrut-reform-amendments/!main" />
+          </applies>
+        </judicial>
+      </analysis>
+      <references source="#repo-generator">
+        <TLCOrganization eId="repo-generator" href="/ontology/organization/repo/akn-corpus" showAs="tools/akn_corpus.py" />
+        <TLCOrganization eId="court" href="/ontology/organization/il/regional-labour-court-beer-sheva" showAs="בית הדין האזורי לעבודה בבאר-שבע" />
+        <TLCOrganization eId="irgun-hamorim" href="/ontology/organization/il/irgun-hamorim" showAs="ארגון המורים" />
+        <TLCOrganization eId="eilat-municipality" href="/ontology/organization/il/eilat-municipality" showAs="עיריית אילת" />
+        <TLCOrganization eId="moe" href="/ontology/organization/il/education-ministry" showAs="משרד החינוך" />
+        <TLCOrganization eId="histadrut-hamorim" href="/ontology/organization/il/histadrut-hamorim" showAs="הסתדרות המורים בישראל" />
+        <TLCOrganization eId="state-israel" href="/ontology/organization/il/state" showAs="מדינת ישראל" />
+        <TLCOrganization eId="local-government" href="/ontology/organization/il/local-government-centre" showAs="מרכז השלטון המקומי" />
+        <TLCOrganization eId="keren-hayesod" href="/ontology/organization/il/keren-hayesod" showAs="קרן היסוד" />
+        <TLCOrganization eId="histadrut" href="/ontology/organization/il/histadrut" showAs="ההסתדרות הכללית" />
+        <TLCOrganization eId="histadrut-maof" href="/ontology/organization/il/histadrut-maof" showAs="הסתדרות המעו&quot;ף" />
+        <TLCOrganization eId="nlc" href="/ontology/organization/il/national-labour-court" showAs="בית הדין הארצי לעבודה" />
+        <TLCOrganization eId="supreme" href="/ontology/organization/il/supreme-court" showAs="בית המשפט העליון" />
+        <TLCPerson eId="p_64b17f49" href="/ontology/person/il/64b17f49" showAs="יוחנן כהן" />
+        <TLCPerson eId="p_19486c41" href="/ontology/person/il/19486c41" showAs="יוסף עובד" />
+        <TLCPerson eId="p_f7a392f9" href="/ontology/person/il/f7a392f9" showAs="דן ברקאי" />
+        <TLCPerson eId="p_2db095d9" href="/ontology/person/il/2db095d9" showAs="סיגל פעיל" />
+        <TLCPerson eId="p_07d8f640" href="/ontology/person/il/07d8f640" showAs="זוהר גיפס" />
+        <TLCPerson eId="p_14013108" href="/ontology/person/il/14013108" showAs="אלון אדיר" />
+        <TLCPerson eId="p_46b8b191" href="/ontology/person/il/46b8b191" showAs="אפנאן אבו טהה" />
+        <TLCConcept eId="reform_oz" href="/ontology/concept/il/reform/oz-latmura" showAs="עוז לתמורה" />
+        <TLCTerm eId="term_0c8af162" href="/ontology/term/il/0c8af162" showAs="המבקש" />
+        <TLCTerm eId="term_416affd4" href="/ontology/term/il/416affd4" showAs="הארגון" />
+        <TLCTerm eId="term_50135715" href="/ontology/term/il/50135715" showAs="חוק שעות עבודה ומנוחה" />
+        <TLCTerm eId="term_6a86c68b" href="/ontology/term/il/6a86c68b" showAs="המשיבים" />
+        <TLCTerm eId="term_6dcff915" href="/ontology/term/il/6dcff915" showAs="מסע ישראלי" />
+        <TLCTerm eId="term_bf9f906a" href="/ontology/term/il/bf9f906a" showAs="בית הספר" />
+        <TLCTerm eId="term_eb8de980" href="/ontology/term/il/eb8de980" showAs="חוק ההסכמים הקיבוציים" />
+        <TLCRole eId="applicant" href="/ontology/role/applicant" showAs="המבקש" />
+        <TLCRole eId="respondent" href="/ontology/role/respondent" showAs="המשיב" />
+        <TLCRole eId="judge" href="/ontology/role/judge" showAs="שופט" />
+        <TLCRole eId="publicRepresentative" href="/ontology/role/public-representative" showAs="נציג ציבור" />
+        <TLCRole eId="lawyer" href="/ontology/role/lawyer" showAs="עורך דין" />
+        <TLCRole eId="author" href="/ontology/role/author" showAs="מחבר" />
+        <TLCRole eId="editor" href="/ontology/role/editor" showAs="עורך" />
+        <TLCConcept eId="sic_date" href="/ontology/concept/sic/date" showAs="תאריך שגוי" />
+        <TLCConcept eId="sic_order" href="/ontology/concept/sic/order" showAs="היפוך סדר" />
+        <TLCConcept eId="sic_typo" href="/ontology/concept/sic/typo" showAs="טעות כתיב" />
+      </references>
+      <notes source="#repo-generator">
+        <note class="sic" marker="כך במקור" refersTo="#sic_date" eId="note_sic_1">
+          <p>צ"ל "8.9.98": כך מדפיס סעיף 21(ג) להסכם עוז לתמורה, שפסק הדין מצטט כאן.</p>
+        </note>
+        <note class="sic" marker="כך במקור" refersTo="#sic_typo" eId="note_sic_2">
+          <p>צ"ל "מקומו".</p>
+        </note>
+        <note class="sic" marker="כך במקור" refersTo="#sic_typo" eId="note_sic_3">
+          <p>צ"ל "מאת".</p>
+        </note>
+        <note class="sic" marker="כך במקור" refersTo="#sic_typo" eId="note_sic_4">
+          <p>צ"ל "הגשת".</p>
+        </note>
+        <note class="sic" marker="כך במקור" refersTo="#sic_typo" eId="note_sic_5">
+          <p>צ"ל "פד"ע".</p>
+        </note>
+        <note class="sic" marker="כך במקור" refersTo="#sic_order" eId="note_sic_6">
+          <p>היפוך סדר: צ"ל "118-119".</p>
+        </note>
+        <note class="sic" marker="כך במקור" refersTo="#sic_typo" eId="note_sic_7">
+          <p>צ"ל "החברה".</p>
+        </note>
+        <note class="sic" marker="כך במקור" refersTo="#sic_date" eId="note_sic_8">
+          <p>צ"ל "התשכ"ט": חוק בית הדין לעבודה הוא משנת 1969.</p>
+        </note>
+      </notes>
+      <proprietary source="#repo-generator" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+        <repo:provenance>
+          <repo:uriScheme>REPO-LOCAL CONVENTION. Israel has no official Akoma Ntoso country namespace or URI registry; these /akn/il/... names were coined in this repository and are not citable outside it.</repo:uriScheme>
+          <repo:prose tier="reading">A verbatim reading of the ruling's pages, made in one pass by a model from the PDF's page images and checked by no person. The reading is the file named in repo:source; its marks (parties, judges, public representatives, lawyers, dates, references to the corpus) and its division into AKN's blocks are the reading's, not the court's.</repo:prose>
+          <repo:date precision="day">the ruling's own date</repo:date>
+          <repo:source path="reference/judgments/2021-11-21_beer-sheva-regional-labour-court_48034-04-18_eilat-trips.pdf" kind="pdf" sha256="6bb7837c8c2976b6cbbfd5d37afe7546714bafeb4fcb5c1939a6533ab242eb3a" />
+          <repo:source path="reference/judgments/2021-11-21_beer-sheva-regional-labour-court_48034-04-18_eilat-trips.md" sha256="29b6a135eee9af7c4e171fe608b374e2e0513714862d8243a98a3940f5e4e78e" kind="reading" read="one pass from the PDF's page images; no person has checked it" />
+          <repo:source url="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/decision48034-04-18/he/48034-04-18.pdf.pdf" read="full" />
+        </repo:provenance>
+        <repo:corpus>
+          <repo:reads href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21" />
+          <repo:reads href="/akn/il/act/collectiveAgreement/1998-09-08/1998-09-08-oz-latmura-out-of-school-activity-livui-tiyulim-gmul/!main" />
+          <repo:reads href="/akn/il/act/collectiveAgreement/2014-06-26/2014-06-26-oz-latmura-bagrut-reform-amendments/!main" />
+        </repo:corpus>
+      </proprietary>
+    </meta>
+    <header>
+      <p><courtType refersTo="#court">בית דין אזורי לעבודה בבאר-שבע - בשבתו באילת</courtType>
+      </p>
+      <p><docNumber>ס"ק 48034-04-18</docNumber>
+      </p>
+      <p><docDate date="2021-11-21">21 נובמבר 2021</docDate>
+      </p>
+      <p>לפני: כב' השופט <judge refersTo="#p_64b17f49" as="#judge">יוחנן כהן</judge>
+      </p>
+      <p>נציג ציבור (עובדים) – מר <judge refersTo="#p_19486c41" as="#publicRepresentative">יוסף עובד</judge>
+      </p>
+      <p>נציג ציבור (מעסיקים) – מר <judge refersTo="#p_f7a392f9" as="#publicRepresentative">דן ברקאי</judge>
+      </p>
+      <p>המבקש: <party refersTo="#irgun-hamorim" as="#applicant">ארגון המורים בבתי הספר העל יסודיים בסמינרים ובמכללות</party>
+      </p>
+      <p>ע"י ב"כ: עו"ד <lawyer refersTo="#p_2db095d9" for="#irgun-hamorim" as="#lawyer">סיגל פעיל</lawyer> ועו"ד <lawyer refersTo="#p_07d8f640" for="#irgun-hamorim" as="#lawyer">זהר גיפס</lawyer>
+      </p>
+      <p>-</p>
+      <p>המשיבים: 1. <party refersTo="#eilat-municipality" as="#respondent">עיריית אילת</party>
+      </p>
+      <p>ע"י ב"כ: עו"ד <lawyer refersTo="#p_14013108" for="#eilat-municipality" as="#lawyer">אלון אדיר</lawyer>
+      </p>
+      <p>2. <party refersTo="#moe" as="#respondent">משרד החינוך התרבות והספורט</party>
+      </p>
+      <p>ע"י ב"כ: עו"ד <lawyer refersTo="#p_46b8b191" for="#moe" as="#lawyer">אפנאן אבו טהה</lawyer>
+      </p>
+      <p>צד נדרש: 3. שמחה הראל</p>
+    </header>
+    <judgmentBody>
+      <introduction>
+        <hcontainer eId="hcont_1" name="part">
+          <heading>פסק דין</heading>
+          <content>
+            <p>עסקינן בהליך קיבוצי בו עתר <party refersTo="#irgun-hamorim" as="#applicant">ארגון המורים בבתי הספר העל יסודיים והמכללות</party> (להלן: "<def refersTo="#term_0c8af162">המבקש</def>" ו/או "<def refersTo="#term_416affd4">הארגון</def>") למתן סעדים כדלהלן:</p>
+            <blockList>
+              <item>
+                <num>א.</num>
+                <p>לקבוע כי על <party refersTo="#eilat-municipality" as="#respondent">עיריית אילת</party> ו<party refersTo="#moe" as="#respondent">משרד החינוך</party> (להלן: "<def refersTo="#term_6a86c68b">המשיבים</def>") לקיים את הוראות <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>, התשי"א – 1951 (להלן: "<def refersTo="#term_50135715">חוק שעות עבודה ומנוחה</def>") ואת הוראות ה<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם הקיבוצי "עוז לתמורה"</ref> ובכלל זה, לקבוע כי אין להעסיק עובדי הוראה בהיקף שעות העולה על זה הקבוע ב<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם הקיבוצי "עוז לתמורה"</ref> ובניגוד ל<ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>, לרבות בעת יציאה לפעילויות חוץ כדוגמת "מסע ישראלי";</p>
+              </item>
+              <item>
+                <num>ב.</num>
+                <p>לקבוע כי בהוצאת עובדי ההוראה של תיכון עירוני מקיף על שם רבין אילת (להלן: "<def refersTo="#term_bf9f906a">בית הספר</def>") לפעילות רצופה במסגרת "מסע ישראלי", החל מהלילה שבין יום א' 29.10.2017 ליום 30.10.2017, בשעה 02:30 לפנות בוקר ועד ללילה שבין מוצ"ש 4.11.2017 ליום א' 5.11.2017, הפרו המשיבים את הוראות הדין ואת הוראות ההסכמים הקיבוציים החלים על הצדדים;</p>
+              </item>
+              <item>
+                <num>ג.</num>
+                <p>להורות למשיבים לשלם לעובדי ההוראה אשר נאלצו לעבוד בשעות נוספות מעבר להיקף הקבוע ב<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם הקיבוצי "עוז לתמורה"</ref>, בעבודת לילה ובמנוחה השבועית בניגוד ל<ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>, את התגמול המגיע להם על פי דין בצירוף פיצוי בגין אילוצם לעבוד בהיקף זה כאמור, בניגוד לדין ולהוראות ההסכמים הקיבוציים החלים עליהם, לאלתר, בצירוף פיצויי הלנת הרכיבים הרלוונטיים.</p>
+              </item>
+            </blockList>
+          </content>
+        </hcontainer>
+      </introduction>
+      <background>
+        <hcontainer eId="hcont_2" name="part">
+          <heading>רקע</heading>
+          <paragraph eId="para_1">
+            <num>1.</num>
+            <content>
+              <p>בחודש אוגוסט 2011 נחתם הסכם קיבוצי שבו הוסכם על רפורמת <concept eId="con_1" refersTo="#reform_oz">עוז לתמורה</concept> (להלן: "<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref>") שכללה שינויים מהותיים במתכונת העבודה של המורים ובתנאי העסקתם. בין היתר, הוארך שבוע העבודה מ-24 שעות שבועיות ל-40 שעות שבועיות, וכן הוסדר נושא התגמול לעובדי ההוראה בעת ליווי טיולים ופעילות חוץ בית ספריות שונות.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_2">
+            <num>2.</num>
+            <content>
+              <p>ההוראות הרלוונטיות לענייננו, מפורטות ב<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">פרק 21 להסכם</ref>, הקובע את שיטת תגמול עובדי ההוראה המועסקים במסגרת הרפורמה בעבור ליווי טיולים ופעילויות חוץ בית ספריות, כמפורט להלן:<embeddedStructure eId="quote_1">
+                  <p>"21. ליווי טיולים ופעילות חוץ בית ספריות</p>
+                  <p>החל בשנת הלימודים תשע"ב, לגבי עובדי הוראה המועסקים בתנאי הרפורמה ביישום מלא, לעניין תגמול עבור ליווי טיולים ופעילות חוץ בית ספרית, יחול האמור להלן:</p>
+                  <p>א. במקום האמור ב<ref href="/akn/il/act/collectiveAgreement/1998-09-08/1998-09-08-oz-latmura-out-of-school-activity-livui-tiyulim-gmul/!main#art_4__para_d">סעיף 4.ד להסכם הקיבוצי מיום 8.9.98</ref> יבוא האמור להלן:</p>
+                  <p>מספר היחידות אשר יינתנו עבור כל סוג פעילות יהיה בהתאם לשעת סיום הפעילות, כמפורט להלן:</p>
+                  <table eId="table_1">
+                    <tr>
+                      <td>
+                        <p>טור א'</p>
+                      </td>
+                      <td>
+                        <p>טור ב'</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <p>שעת סיום הפעילות / אופי הפעילות</p>
+                      </td>
+                      <td>
+                        <p>סה"כ יחידות לפעילות</p>
+                      </td>
+                    </tr>
+                  </table>
+                  <p>א. פעילות המסתיימת:</p>
+                  <table eId="table_2">
+                    <tr>
+                      <td>
+                        <p>בין 16:00 לבין 18:00</p>
+                      </td>
+                      <td>
+                        <p>1</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <p>בין 18:00 לבין 21:00</p>
+                      </td>
+                      <td>
+                        <p>2.5</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <p>בין 21:00 לבין 24:00</p>
+                      </td>
+                      <td>
+                        <p>4</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <p>פעילות מנותקת: בין 16:00 לבין 24:00</p>
+                      </td>
+                      <td>
+                        <p>3</p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <p>ב. פעילות עם לינה</p>
+                      </td>
+                      <td>
+                        <p>7</p>
+                      </td>
+                    </tr>
+                  </table>
+                  <p>למען הסר ספק, יובהר כי עבור כל יציאה מחוץ למוסד החינוכי יינתן אך ורק מספר היחידות המצוינות מול שעת הסיום של אותה הפעילות.</p>
+                  <p>מספרי היחידות המצוינים בטור ב' לא יינתנו במצטבר עבור פעילות אחת (פרט למקרה בו הפעילות כוללת יותר מלינה אחת. במקרה כזה מספר היחידות יחושב בהתאם למספר הלינות).</p>
+                  <p>ב. במקום האמור ב<ref href="/akn/il/act/collectiveAgreement/1998-09-08/1998-09-08-oz-latmura-out-of-school-activity-livui-tiyulim-gmul/!main#att_1">נספח א' להסכם הקיבוצי מיום 8.9.98</ref> יבוא האמור להלן:</p>
+                  <p>עובד הוראה המלווה טיול או משתתף בפעילות חוץ בית ספרית, ביום החופשי שלו או ביום בו אינו משובץ לעבודה ביום עבודה מלא (8 שעות) יהיה זכאי לתשלום עבור שעות, לפי ערך שעת מילוי מקום בהתאם למפורט להלן:</p>
+                  <p>1) ביום החופשי שלו – 8 שעות או מספר שעות הטיול/הפעילות, לפי הנמוך ביניהם.</p>
+                  <p>2) ביום שאינו משובץ ביום עבודה מלא – ההפרש בין 8 שעות או מספר הטיול/הפעילות לפי הנמוך ביניהם, לבין מספר השעות בהן היה משובץ באותו היום.</p>
+                  <p>ג. עבור השתתפות בפעילות אשר חל לגביה <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21__para_a">סעיף קטן (א)</ref>, ואשר מתקיימת ביום החופשי של עובד ההוראה או ביום בו אינו משובץ ביום עבודה מלא (8 שעות), יהיה עובד ההוראה זכאי הן לתגמול לפי <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21__para_a">סעיף קטן (א)</ref>, והן לתגמול לפי <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21__para_b">סעיף קטן (ב)</ref> האמור להסכם הקיבוצי מיום 8.8.98<noteRef class="sic" marker="כך במקור" placement="inline" href="#note_sic_1" refersTo="#sic_date" />.</p>
+                  <p>ד. למען הסר ספק, אין באמור בסעיף זה כדי לשנות את יתר הכללים החלים לגבי תגמול עבור ליווי טיולים והשתתפות בפעילות בית ספרית".</p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_3">
+            <num>3.</num>
+            <content>
+              <p>עובר לחתימת <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref>, עמד בתוקפו <ref href="/akn/il/act/collectiveAgreement/1998-09-08/1998-09-08-oz-latmura-out-of-school-activity-livui-tiyulim-gmul/!main">הסכם קיבוצי מיום 8.9.1998</ref>, אשר נחתם בין <organization eId="org_2" refersTo="#state-israel">מדינת ישראל</organization> לבין <organization eId="org_3" refersTo="#histadrut-hamorim">הסתדרות המורים</organization>, אשר קבע, בין היתר, את שיטת התגמול בעבור השתתפות עובדי הוראה בליווי טיולים ופעילויות חוץ בית ספריות ובכללן פעילויות המשלבות גם לינה (להלן: "<ref href="/akn/il/act/collectiveAgreement/1998-09-08/1998-09-08-oz-latmura-out-of-school-activity-livui-tiyulim-gmul/!main">הסכם 1998</ref>").</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_4">
+            <num>4.</num>
+            <content>
+              <p>"<def refersTo="#term_6dcff915">מסע ישראלי</def>" – הינו פרויקט מסע ערכי חינוכי וחוויתי להעצמת תחושת השייכות לעם, לארץ <organization eId="org_4" refersTo="#state-israel">ולמדינת ישראל</organization>. בשנים האחרונות אימץ <organization eId="org_5" refersTo="#moe">משרד החינוך</organization> את הפרויקט והחל ליישמו במסגרת בתי הספר התיכוניים ברחבי הארץ, "כדי להשיג זאת משלב המסע בין תהליך מתמשך במסגרת בית הספר לבין פעילות בלתי שגרתית אשר תוציא את התלמיד משגרת יומו, תוביל אותו לחוויות רבות ומגוונות ותזמן לו התבוננות פנימית לתוך עצמו, תוך בירור מקימו <noteRef class="sic" marker="כך במקור" placement="inline" href="#note_sic_2" refersTo="#sic_typo" /> ביחס למעגלים שבהם מתנהלים חייו.</p>
+              <p>התכנית תתקיים במסגרת בית-הספר, והיא תשתף מלבד תלמידים גם מורים מקצועיים, מחנכים והורים רבים... מסע ישראלי שונה בקנה המידה הרחב שלו מכל פעולה שהתקיימה אי פעם במערכת החינוך, הודות ליסודות הבאים: הפעולה אינטנסיבית, ממושכת ודורשת מאמץ ניכר מכל המשתתפים במסע".<authorialNote eId="fnt_1" marker="1" placement="bottom">
+                  <p>מתוך דף הפרויקט באתר <organization eId="org_6" refersTo="#moe">משרד החינוך</organization> בכתובת: http://edu.gov.il/noar/minhal/dipartments</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_5">
+            <num>5.</num>
+            <content>
+              <p>ביום 28.9.2017, חודש טרם המועד שנקבע ליציאה למסע ישראלי (29.10.2017), נערכה פניה מטעם בית הספר לתלמידי כיתות י"א ולהוריהם, במסגרתה הוצגה תכנית המסע ומטרותיו וכן צוינו המועדים המתוכננים בהם יצאו תלמידי שכבה י"א לפעילות המתוכננת במסגרת המסע.<authorialNote eId="fnt_2" marker="2" placement="bottom">
+                  <p>נספח 11 לתגובת המשיבה 1.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_6">
+            <num>6.</num>
+            <content>
+              <p>ביום 23.10.2017 פנתה מנהלת בית הספר – גב' הראל שמחה (להלן: "גב' הראל") למפקחת על בית הספר מטעם <organization eId="org_7" refersTo="#moe">משרד החינוך</organization> – הגב' עדה נגר (להלן: "גב' נגר"), על מנת לקבל אישור למסע. לפנייתה צירפה גב' הראל את לוחות הזמנים ואת תכנית המסע וכן פירוט המסלול על גבי האישור הביטחוני.<authorialNote eId="fnt_3" marker="3" placement="bottom">
+                  <p>נספח ה' לתגובת המשיבה 2.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_7">
+            <num>7.</num>
+            <content>
+              <p>ביום 26.10.2017 השיבה הגב' נגר לפנייתה של הגב' הראל, תוך שהיא מציינת כי היא מאשרת את תכנית המסע מבחינה פדגוגית, זאת בכפוף לאישור מנהלת הטיולים <organization eId="org_8" refersTo="#moe">במשרד החינוך</organization>
+                <authorialNote eId="fnt_4" marker="4" placement="bottom">
+                  <p>נספח ו' לתגובת המשיבה 2.</p>
+                </authorialNote>. אישור מנהלת הטיולים ניתן באותו היום – 26.10.2017<authorialNote eId="fnt_5" marker="5" placement="bottom">
+                  <p>נספח ז' לתגובת המשיבה 2.</p>
+                </authorialNote>.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_8">
+            <num>8.</num>
+            <content>
+              <p>ביום 29.10.2017 נשלחה לגב' הראל טבלה ובה פרטי התקשרות עם מרכזי המסע בבתי ספר נוספים מרחבי הארץ, אשר יצאו למסע במקביל לשכבה י"א בבית הספר.<authorialNote eId="fnt_6" marker="6" placement="bottom">
+                  <p>נספח 14 לתשובת המשיבה 2.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_9">
+            <num>9.</num>
+            <content>
+              <p>ביום 30.10.2017, בעקבות פניה של עובדי הוראה ו/או של הארגון, ניתנה חוות דעת מאת הלשכה המשפטית <organization eId="org_9" refersTo="#moe">במשרד החינוך</organization> לפיה, עובד הוראה שנפגע במהלך עבודתו מכוסה בביטוח תאונות עבודה, זאת ללא כל קשר למועד ביצוע העבודה.<authorialNote eId="fnt_7" marker="7" placement="bottom">
+                  <p>נספח ח' לתשובת המשיבה 2.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_10">
+            <num>10.</num>
+            <content>
+              <p>ביום 9.11.2017, מספר ימים לאחר סיום המסע, העבירה הגב' הראל אישורים לתשלום בעבור ליווי המסע למורים המועסקים על ידי המשיבה 1, זאת על גבי טופס ייעודי.<authorialNote eId="fnt_8" marker="8" placement="bottom">
+                  <p>נספח 16 לתשובת המשיבה 2.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_11">
+            <num>11.</num>
+            <content>
+              <p>במסגרת תלוש השכר לחודש 11/2017 שולם למורים המועסקים על ידי המשיבה 1 תגמול בעבור ליווי המסע. בנוסף, במסגרת תלושי השכר לחודש 4/2018 השלימה המשיבה 1 לכל אחד מהמורים סך השווה ל-8 שעות מילוי מקום, זאת בעבור עבודתם במהלך יומו האחרון של המסע, תשלום שלא הועבר אליהם בתלוש 11/2017, נוכח טעות.<authorialNote eId="fnt_9" marker="9" placement="bottom">
+                  <p>תלושי שכר לחודשים 11/2017 ו-4/2018 – נספח 17 לתשובת המשיב 2.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_12">
+            <num>12.</num>
+            <content>
+              <p>ביום 15.1.2018, נשלח מכתב דרישה מעת <noteRef class="sic" marker="כך במקור" placement="inline" href="#note_sic_3" refersTo="#sic_typo" /> ב"כ המבקש, במסגרתו הועלו טענות מטענות שונות, כנגד התנהלותה של הגב' הראל והמשיבה 1, בכל הנוגע ליציאה למסע ולתשלום זכויותיהם של עובדי ההוראה שהשתתפו בו.<authorialNote eId="fnt_10" marker="10" placement="bottom">
+                  <p>נספח 18 לתשובת המשיבה 1.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_13">
+            <num>13.</num>
+            <content>
+              <p>ביום 21.1.2018 פנתה הגב' הראל במכתב לגב' עמירה חיים – מנהלת מחוז דרום – <organization eId="org_10" refersTo="#moe">משרד החינוך</organization> ולמר מאיר יצחק הלוי – ראש העיר אילת, בו היא מציינת כי פנייתו של המבקש בעניין מסע ישראלי והעובדה לפיה אף בית ספר בארץ לא נקרא לסדר בעניין דומה, מלמדת על המשך הרדיפה האישית של המבקש ומר אלון – נציג המבקש בעיר אילת, את צוות בית הספר ואת הגב' הראל.</p>
+              <p>לגופו של עניין, טענה הגב' הראל במכתבה כי כלל המורים אשר השתתפו במסע ביקשו ובחרו להשתתף בו, זאת לנוכח חשיבותו החינוכית הרבה וכי מורים אלה קיבלו תגמול מלא עבור השתתפותם במסע, זאת על פי הקבוע בחוק ובהסכמים הקיבוציים. עוד ציינה הגב' הראל כי המסע יצא לאחר קבלת כלל האישורים הנדרשים, כאשר אף לא אחד מבתי הספר שיצאו למסע נקרא לסדר על ידי המבקש בהקשר זה.<authorialNote eId="fnt_11" marker="11" placement="bottom">
+                  <p>נספח 19 לתשובת המשיבה 1.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_14">
+            <num>14.</num>
+            <content>
+              <p>ביום 22.1.2018 ניתנה "הצהרת צוות י"א בעניין המסע הישראלי תשע"ח", עסקינן בשמונה עובדי הוראה אשר לקחו חלק במסע (חלקם מועסקים על ידי המשיבה 1 וחלקם על ידי המשיב 2) לפיה, טרם היציאה למסע נשאלו עובדי ההוראה באופן פרטני על רצונם לצאת ולהשתתף בו וענו בחיוב.<authorialNote eId="fnt_12" marker="12" placement="bottom">
+                  <p>נספח 20 לתשובת המשיבה 1.</p>
+                </authorialNote>
+              </p>
+              <p>בנוסף, שלוש מורות מצוות י"א שלא יצאו למסע הישראלי הצהירו כי על אף סירובן לצאת למסע, הנהלת בית הספר קיבלה בהבנה את בקשתן, והאפשרות לבקש שלא להשתתף הובאה לידיעתן מבעוד מועד.<authorialNote eId="fnt_13" marker="13" placement="bottom">
+                  <p>נספח 21 לתשובת המשיבה 1.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_15">
+            <num>15.</num>
+            <content>
+              <p>ביום 29.1.2018 השיבה המשיבה 1 למכתב ב"כ המבקש, תוך שהיא מציינת כי "המסע הישראלי" יצא באישור מפקח של"ח מר איציק רוס ומפקחת בית הספר – הגב' נגר, המדובר בפעילות הנהוגה והקבועה במספר רב של מוסדות חינוך ברחבי הארץ. עוד ציינה המשיבה 1, כי כלל המורים שהשתתפו בפעילות הביעו את רצונם להשתתף במסע, וקיבלו את שכרם בהתאם לנוהל והדין.<authorialNote eId="fnt_14" marker="14" placement="bottom">
+                  <p>נספח 22 לתשובת המשיבה 1.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_16">
+            <num>16.</num>
+            <content>
+              <p>ביום 25.4.2018 הוגשה בקשת הצד על ידי הארגון.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_17">
+            <num>17.</num>
+            <content>
+              <p>להלן תמצית טענות המבקש:</p>
+              <blockList>
+                <item>
+                  <num>17.1</num>
+                  <p>שבעה עובדי הוראה בבית הספר, אשר השתתפו ב"מסע ישראלי", אולצו לעבוד בשעות ארוכות החורגות מאלו הקבועות בהסכמים הרלוונטיים, בעבודת לילה ובמנוחה שבועית בניגוד לכל דין, תוך רמיסת זכויותיהם הקוגנטיות של אותם עובדי הוראה, מורים מסורים ומוערכים.</p>
+                </item>
+                <item>
+                  <num>17.2</num>
+                  <p>התנהלות זו, אשר קיבלה את חסותה המלאה של המשיבה 1, כללה יציאה ל"מסע הישראלי" באישון לילה, שעות לפני השעה המותרת לפעילויות בית ספריות, העסקה משך שעות ארוכות העולה על המכסה המותרת ביום לרבות מכסת השעות הנוספת המותרת ליום, ואילוץ עובדי ההוראה לעבוד בעבודת לילה ובמנוחה שבועית והחזרתם בשעת לילה מאוחרת, ב-1:00 לפנות בוקר, התנהלות שכזו הינה פסולה ואף מנצלת באופן ציני את מסירותם של עובדי ההוראה, אשר מחד פוחדים וחוששים ממש על מקום עבודתם ומאידך מסורים לתלמידיהם ולעבודת ההוראה באופן מעורר הערצה.</p>
+                </item>
+                <item>
+                  <num>17.3</num>
+                  <p>כל זה נעשה, ללא קבלת ההיתרים הנדרשים לפי <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref> וחמור מכך – מבלי שהמשיבים טרחו לשלם לעובדי ההוראה את הסכומים המגיעים להם בגין עבודתם בשעות נוספות, בעבודת לילה ובמנוחה שבועית.</p>
+                </item>
+                <item>
+                  <num>17.4</num>
+                  <p>משהפרו המשיבים את הוראות <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref> והנחיות בדבר שעת היציאה – על המשיבה 1 לשלם את מלוא הסכומים המגיעים לעובדי ההוראה לפי <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>, בנוסף לגמולים כאלו או אחרים הקיימים בהסכמים הקיבוציים המיוחדים, ואשר אינם נותנים את המענה השלם למקרה של הפרה בוטה כפי זו שהתרחשה במקרה דנא. במקרה כאמור, יש לפעול בהתאם להוראות <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref> ולשלם את הגמול המתאים כאמור בסעיפים 16 ו-17 ל<ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>, לכל הפחות.</p>
+                </item>
+                <item>
+                  <num>17.5</num>
+                  <p>באשר לטענה המופרכת לפיה כל המורים שהשתתפו הביעו את רצונם להשתתף במסע, הרי שהלכה ידועה היא כי לא ניתן להתנות על זכויות קוגנטיות וגם הסכמה של אותו עובד – וודאי שאינה מבטיחה פגיעה כאמור בשום צורה שהיא.</p>
+                </item>
+                <item>
+                  <num>17.6</num>
+                  <p><ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם עוז לתמורה</ref> והוראותיו הותקנו לפני מועד תחילת פעילות "מסע ישראלי", וכלל לא מתחשבים בפעילות מיוחדת זו המתפרשת על פני שבוע שלם. אין באף פעילות בחוזר ליווי הטיולים אפשרות התואמת את מסע ישראלי ואופיו. המשיבים לא פעלו גם בהתאם ל<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם עוז לתמורה</ref> וגם לא בהתאם לחוזר ליווי תלמידים, כאשר העסיקו את עובדי ההוראה בלילות, מעבר לשעות נוספות מותרות, וביום המנוחה השבועי, בניגוד לדין וללא תשלום.</p>
+                </item>
+                <item>
+                  <num>17.7</num>
+                  <p>מהעדויות עלה כי הוכחה מתכונת עבודה מסביב לשעון וכמעט 24/7 במשך שבעה ימים, עבודה הכוללת חוסר בשעות שינה וביצוע שמירות ליליות. כמו כן, הוכחה מתכונת עבודה ביום המנוחה השבועי – שישי-שבת; בנוסף הוכחה מתכונת של יציאה למסע עוד טרם שעת היציאה המותרת על פי ההסכמים הקיבוציים וביום לפני תחילת הטיול.</p>
+                </item>
+                <item>
+                  <num>17.8</num>
+                  <p>יש לדחות מכל וכל את הניסיון להציג את עצם הגשת הליך זה כחלק מסכסוך אישי בין נציג הארגון לבין הגב' הראל.</p>
+                </item>
+              </blockList>
+              <p><organization eId="org_11" refersTo="#irgun-hamorim">ארגון המורים</organization> אינו מגיש הליכים קיבוציים על סמך סכסוכים אישיים ויש להסיר טענה זו מסדר היום. הארגון הסכים עוד בדיון הראשון להסיר את הגב' הראל מרשימת המשיבים ולהותירה כצד נדרש. ובכל מקרה הוכח כי הסכסוך בין מר אלון לבין הגב' הראל היה סכסוך אישי, ואפילו הדדי, כאשר שניהם הגישו תביעות הדדיות, אשר הסתיימו בהסכמה.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_18">
+            <num>18.</num>
+            <content>
+              <p>להלן תמצית טענות המשיבה 1:</p>
+              <blockList>
+                <item>
+                  <num>18.1</num>
+                  <p>יש להורות על דחייתה של הבקשה על הסף, מהטעמים הבאים:</p>
+                </item>
+                <item>
+                  <num>א.</num>
+                  <p>אין עניינה של הבקשה בסכסוך קיבוצי – המשיבה 1 טענה כי אין המדובר בסכסוך קיבוצי מחמת היותה בקשה פרטנית, העוסקת בעניינם של מספר מצומצם של מורים, בקשה שאינה מתאימה להתדיין במסגרת סכסוך קיבוצי.</p>
+                </item>
+              </blockList>
+              <p>הסכסוך שהובא בפני בית הדין במסגרת בקשה זו מקורו בסכסוך פנימי שהתגלע בין המבקש ונציגו בעיר אילת – מר אלון, לבין מנהלת בית הספר – הגב' הראל, אשר אותם המורים ש"נפגעו" (לשיטתו של המבקש) מהתנהלות המשיבים אף לא צורפו כצד להליך או העניקו תצהיר במסגרתו – ללמדך על אופיו ה"קיבוצי" של הסכסוך.</p>
+              <p>בנסיבות אלה, ככל שאכן טוענים אותם המורים שנפגעו מהתנהלות המשיבים, הרי שמדובר בסכסוך פנימי בין אותם המורים לבין הנהלת בית הספר – סכסוך שיש לברר במסגרת הליכים פרטניים ולא על דרך של סכסוך קיבוצי.</p>
+              <blockList>
+                <item>
+                  <num>ב.</num>
+                  <p>הבקשה הינה זילות ההליך הקיבוצי ושימוש לרעה בהליכי המשפט – המבקש עושה שימוש לרעה בהליכים המשפטיים בבית הדין, שעה שהוא מנסה, במסווה של בקשת צד להליך קיבוצי להפגין כוחניות כלפי הגב' הראל – והכל על מנת להביא לסילוקה מתפקידה.</p>
+                </item>
+                <item>
+                  <num>ג.</num>
+                  <p>שיהוי וחוסר ניקיון כפיים – דין הבקשה להידחות גם בשל שיהוי ניכר בהגשתה ובשל חוסר ניקיון כפיים המתבטא באי הצגתן של עובדות מהותיות הרלוונטיות לבקשה דנא ואשר ידועות היטב למבקש ולנציגו.</p>
+                </item>
+                <item>
+                  <num>18.2</num>
+                  <p>יש להורות על דחייתה של הבקשה לגופה, בשל הטעמים הבאים:</p>
+                </item>
+                <item>
+                  <num>א.</num>
+                  <p>היעדר כל עילה שבדין להתערבות שיפוטית – כל פעולותיה של המשיבה 1 ביחס ליציאתם של עובדי ההוראה לפעילות במסגרת המסע נעשו בהתאם להוראות הדין וההסכמים הקיבוציים החלים בעניינם של עובדי ההוראה ובכלל זה הוראות ההסכמים הקיבוציים ותקנון שירות עובדי ההוראה אשר עניינן תגמול עובדי הוראה בגין פעילויות חוץ.</p>
+                </item>
+                <item>
+                  <num>ב.</num>
+                  <p>בניגוד מוחלט לטענות המבקש, כלל המורים, אשר נטלו חלק בפעילות הביעו את רצונם והסכמתם לקחת חלק במסע, תוך שהם מודעים היטב לחשיבותה של הפעילות ותוך שהם מצהירים כי ההשתתפות בפעילות לא נכפתה על איש מביניהם.</p>
+                </item>
+              </blockList>
+              <p>נהפוך הוא – כל חבר צוות הוראה אשר ביקש שלא לקחת חלק בפעילות, שוחרר ממנה על ידי הגב' הראל, מבלי שנדרש לספק כל הסבר לסירובו.</p>
+              <blockList>
+                <item>
+                  <num>ג.</num>
+                  <p>השתתפות בית הספר במסגרת המסע אושרה על ידי כלל הגורמים האמונים על אישורה, הן ברמה הפדגוגית והן ברמה הביטחונית ובטיחותית ויותר מכך – עובדי ההוראה אשר נטלו חלק במסע זכו לתגמול הקבוע לעניין זה בהוראות ההסכמים הקיבוציים החלים עליהם, לרבות הוראות <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">ההסכם ליישום רפורמת "עוז לתמורה"</ref>.</p>
+                </item>
+                <item>
+                  <num>18.3</num>
+                  <p>המבקש בחר להביא לעדות מספר רב של עדים אשר אינם רלוונטיים להליך, ביניהם בעלי תפקידים מבתי ספר אחרים בעיר, אשר כלל לא נכחו ולא נטלו חלק במסע הישראלי בבית ספר רבין, או גורמים מתוך בית הספר רבין, אשר לא נטלו חלק פעיל במסע.</p>
+                </item>
+                <item>
+                  <num>18.4</num>
+                  <p>עסקינן בדרישה לסעד כספי פרטני, אשר מוגשת במסגרת הליך הנחזה להיות הליך של סכסוך קיבוצי, ללא כל פירוט ביחס לזהות עובדי ההוראה אשר זכאים, לשיטתו לאותו הסעד, ללא כל פירוט ביחס לסכומים הנתבעים ומבלי שהוצגה לבית הדין כל עדות או ראיה ביחס לזכאות מי מבין עובדי ההוראה, אשר כלל לא זומנו למתן עדות ואשר כלל לא היו מודעים לעצם הגשה <noteRef class="sic" marker="כך במקור" placement="inline" href="#note_sic_4" refersTo="#sic_typo" /> הבקשה.</p>
+                </item>
+              </blockList>
+            </content>
+          </paragraph>
+          <paragraph eId="para_19">
+            <num>19.</num>
+            <content>
+              <p>להלן תמצית טענות המשיבים 2 ו-3:</p>
+              <blockList>
+                <item>
+                  <num>19.1</num>
+                  <p>גב' הראל – המשיבה 3, הגישה בקשה לסילוק ההליך על הסף כנגדה, מחוסר סמכות עניינית ומחוסר עילת תביעה משפטית כנגדה. גב' הראל טענה כי מסכת העובדות כפי שפורטה במסגרת בקשת הצד, אינה יוצרת כל עילת תביעה כלפיה. כל הסעדים המבוקשים הינם כתוצאה מהפעלת תכנית מסע ישראלי <organization eId="org_12" refersTo="#moe">שמשרד החינוך</organization> התווה, ואין כל סעד משפטי בבקשה כנגד המשיבה 3.</p>
+                </item>
+                <item>
+                  <num>19.2</num>
+                  <p>יש לסלק את הבקשה על הסף היות ועסקינן בסכסוך פרטני במהותו, ועל כן הבקשה אינה מתאימה לסכסוך קיבוצי. המבקש מיקד את טיעוניו בטענות להתנהלות פוגענית ופסולה כלפי 7 עובדי הוראה, בכך שאולצו לצאת עם התלמידים ל"מסע ישראלי", אין המדובר בסכסוך קיבוצי, ומשכך יש לסלק את הבקשה על הסף.</p>
+                </item>
+                <item>
+                  <num>19.3</num>
+                  <p><organization eId="org_13" refersTo="#irgun-hamorim">ארגון המורים</organization> אינו מהווה הארגון היציג ביחס לעובדי הוראה המועסקים בשירות המדינה. בפסיקה נקבע כי כל עוד לא הוכרה יציגותו של <organization eId="org_14" refersTo="#irgun-hamorim">ארגון המורים</organization> בחטיבות הביניים, אין להכיר בו כארגון היציג לגבי עובדי ההוראה בחטיבת הביניים, אשר המדינה היא מעסיקתם, וכפועל יוצא מכך הוא אינו יכול לבקש סעד כ"ארגון עובדים יציג", לגבי תוספת "<concept eId="con_15" refersTo="#reform_oz">עוז לתמורה</concept>" (<inline name="caseCitation">סק"כ 64175-09-14</inline> <organization eId="org_16" refersTo="#irgun-hamorim">ארגון המורים</organization> נ' <organization eId="org_17" refersTo="#state-israel">מדינת ישראל</organization> (מיום 20.7.2017)).</p>
+                </item>
+                <item>
+                  <num>19.4</num>
+                  <p>מבקשת הצד עלתה תמונה כי נעשה עוול ל-7 מורים מבית הספר, שהינם בלתי מזוהים בטענה, כי המורים חוששים לחשוף את זהותם ובעיקר מתגובתה של מנהלת בית הספר – גב' הראל.</p>
+                </item>
+              </blockList>
+              <p>ברם, כל המורים מבית הספר שיצאו למסע ישראלי, חתמו על הצהרה לפיה, יצאו למסע מרצונם. מכתב ההצהרה נערך בשלב מוקדם, בעת התכתבות קודמת שהיתה בנושא, וביוזמתם של המורים שהשתתפו במסע, תוך הזדהותם וחתימתם על גבי ההצהרה. כך העידו גב' מרינה מסראווי, גב' תקווה שרון וגב' נאדיה וואקד.</p>
+              <blockList>
+                <item>
+                  <num>19.5</num>
+                  <p>הוכח כי עבודתם של המורים בליווי התלמידים במסע ישראלי, והתגמול בעד עבודה זו לא חורג מהוראות <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם עוז לתמורה</ref>. <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם עוז לתמורה</ref> הוא הסעיף הרלוונטי למקרה דנן, עליו הסכים וחתם <organization eId="org_18" refersTo="#irgun-hamorim">ארגון המורים</organization> וקיימו אותו משך שנים רבות.</p>
+                </item>
+                <item>
+                  <num>19.6</num>
+                  <p>הוכח כי שעות העבודה במסע הישראלי, בוצעו לסירוגין וימי המסע כללו שעות מנוחה והפוגות ואין להן כל קשר לשעות הוראה במסגרת הוראה בבית הספר. על כן, גם מסיבה זו לא היתה כל הפרה להוראות <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>.</p>
+                </item>
+                <item>
+                  <num>19.7</num>
+                  <p>קיים היתר כללי להעסקה בשעות נוספות ובמנוחה השבועית לשם טיפול בילדים, שכוחו יפה גם לעבודת המורים במסגרת תכנית "מסע ישראלי".</p>
+                </item>
+                <item>
+                  <num>19.8</num>
+                  <p>מעבר לאמור יש להדגיש כי קבלת טענת הארגון לתגמול עובדי הוראה מעבר לקבוע ב<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם עוז לתמורה</ref>, היא טענה כלכלית אשר יש בה כדי להטיל הוצאות כספיות משמעותיות ביותר על המדינה, דבר שיוביל לצמצום משמעותי של תכנית "מסע ישראלי", ואולי אף לביטולה כליל. בכך תוחטא אחת המטרות החשובות של מפעל חינוכי ערכי אשר עובדי ההוראה המשתתפים בו במשך השנים מעידים על היותו אחת התכניות החינוכיות המשמעותיות ביותר הקיימות כיום עבור בני נוער בגילאי החינוך העל יסוד. כמו כן, הדבר מהווה הפרה של <ref href="/akn/il/act/collectiveAgreement/2018-03-14/2018-03-14-oz-latmura-wage-agreement-2017-2022/!main">ההסכם הקיבוצי מיום 14.3.2018</ref> לעניין השקט התעשייתי ומיצוי התביעות הקבועים בו וכן חריגה מגדרות הדיון כפי שציווה <organization eId="org_19" refersTo="#nlc">בית הדין הארצי</organization>.</p>
+                </item>
+              </blockList>
+            </content>
+          </paragraph>
+        </hcontainer>
+        <hcontainer eId="hcont_3" name="part">
+          <heading>מהלך הדיון</heading>
+          <paragraph eId="para_20">
+            <num>20.</num>
+            <content>
+              <p>ביום 6.2.2019 התקיים דיון בבקשה לסילוק על הסף. ב"כ המבקש טענה כי לפי ההלכה בסכסוכים קיבוציים, בית הדין נדרש להתייחס לטענות הללו במסגרת פסק הדין ולא להידרש לבקשות לסילוק על הסף בתחילת ההליך (עמ' 2 לפרוטוקול מיום 6.2.2019, ש' 28-30).</p>
+              <p>בהתייחס לבקשת המשיבה 3 לסילוק הבקשה נגדה על הסף, הסכימו הצדדים כי הבקשה תימחק והמשיבה 3 תצורף כצד נדרש להליך. עוד נקבע בהחלטה מיום 6.2.2019 כי היות ומדובר בסכסוך הקשור לבית ספר שמיקומו באילת וכל העדים הינם תושבי אילת, יש להעביר את הדיון בהליך הקיבוצי לאילת.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_21">
+            <num>21.</num>
+            <content>
+              <p>התקיימו שלושה דיוני הוכחות באילת, האחד ביום 8.9.2019, השני ביום 9.9.2019 והשלישי ביום 15.9.2020.</p>
+            </content>
+          </paragraph>
+        </hcontainer>
+      </background>
+      <motivation>
+        <hcontainer eId="hcont_4" name="part">
+          <heading>הבקשה לסילוק על הסף – האם עסקינן בסכסוך פרט אשר אין מקום לדון בו במסגרת הליך קיבוצי?</heading>
+          <paragraph eId="para_22">
+            <num>22.</num>
+            <content>
+              <p>בבואנו לדון בבקשה לסילוק על הסף של הליך קיבוצי, עלינו לעשות זאת במתינות ובזהירות, על פי ההלכה הפסוקה שנקבעה <organization eId="org_20" refersTo="#nlc">בבית הדין הארצי</organization>, לפיה לעולם יש להעדיף את בירור הסכסוך לגופו על פני סילוק על הסף.<authorialNote eId="fnt_15" marker="15" placement="bottom">
+                  <p>דב"ע מג/4-3 <organization eId="org_21" refersTo="#histadrut">ההסתדרות הכללית</organization> – <organization eId="org_22" refersTo="#state-israel">מדינת ישראל</organization>, <inline name="lawReport">פד"ע יד' 71, 76</inline>.</p>
+                </authorialNote>
+              </p>
+              <p>יחד עם זאת, יש לזכור כי במקרה זה, מחיקת ההליך על הסף אינה סוף הדרך, מאחר שגם לשיטתם של המשיבים, ראוי שהסכסוך יתברר במסגרת תביעות פרטניות. היינו, אין טענה כי אין מקום לדון כלל בסכסוך, אלא השאלה הינה מהי הדרך הדיונית בה הסכסוך יתברר.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_23">
+            <num>23.</num>
+            <content>
+              <p>האבחנה בין סכסוך קיבוצי לבין סכסוך פרטני, נוסחה על ידי <organization eId="org_23" refersTo="#nlc">בית הדין הארצי</organization> כך:<embeddedStructure eId="quote_2">
+                  <p>"המחוקק הבחין בין תובענה שבין עובד ומעבידו שעילתה ביחסי עבודה לבין תובענה בסכסוך קיבוצי בין מי שיכולים להיות צדדים להסכם קיבוצי (ר' סעיפים 24(א)(1) ו(2) ו-25(1) ל<ref href="https://he.wikisource.org/wiki/חוק_בית_הדין_לעבודה">חוק בית הדין לעבודה</ref>, תשכ"ט – 1969).</p>
+                  <p>הצדדים בשני סוגי התובענות הם צדדים שונים, עילות התביעה הן שונות, מהות הסעדים היא שונה וסדרי הדין בהם שונים (ר' דב"ע מה/12-4 <organization eId="org_24" refersTo="#state-israel">מדינת ישראל</organization> – <organization eId="org_25" refersTo="#histadrut">ההסתדרות הכללית</organization> של העובדים בא"י, <inline name="lawReport">פד"ע יז 3, 13-12</inline>).</p>
+                  <p>ככלל, הסכסוך הקיבוצי מתייחס לעניינים העולים מהחלק האובליגטורי של הסכם קיבוצי או הוראה נורמטיבית המקנה מעמד לארגון העובדים, אך סכסוך קיבוצי אינו מצבור של סכסוכים אינדיבידואליים. הדברים פורטו בדב"ע שן/10-4 <organization eId="org_26" refersTo="#keren-hayesod">קרן היסוד</organization> – הסתדרות האקדמאים במדעי החברה והרוח ואח', פךד"ע <noteRef class="sic" marker="כך במקור" placement="inline" href="#note_sic_5" refersTo="#sic_typo" /> כב 111, -119 118<noteRef class="sic" marker="כך במקור" placement="inline" href="#note_sic_6" refersTo="#sic_order" />, וההלכה סוכמה שם כדלקמן:</p>
+                  <p>"בדרך כלל סכסוך שנושאו הוא הוראות נורמטיביות שבהסכם קיבוצי יכול להיות סכסוך קיבוצי, אם יש לארגון העובדים עניין בו, בשים לב לאופיו, להיקפו ולמידת חשיבותו התקדימית, העקרונית והפרשנית של הסכסוך, ואם הוא נוגע לכלל העובדים או שהוא עניינה של קבוצה מבין העובדים".</p>
+                  <p>יש כמובן לראות בחיוב את התייצבותו של ארגון עובדים לשמירה על זכויותיו של עובד במקום העבודה. עם זאת, יש לשאול את השאלה האם התייצבות זו צריכה להיות בדרך של סיוע ותמיכה בתביעה האינדיבידואלית של העובד או שהיא ניתנת להיעשות בדרך של ניהול "סכסוך קיבוצי" נגד המעביד.</p>
+                  <p>ככל שלארגון העובדים יש זכות על-פי ההוראה הנורמטיבית שבהסכם הקיבוצי, ברור שהוא יכול לנהל "סכסוך קיבוצי" בעניין קיומה או הפרתה של אותה זכות, וניתן לו מעמד לשם כך. ככל שאין לו זכות כאמור, אך יש לארגון העובדים השקפה בנושא מסוים או עמדה בסכסוך מסוים, תעלה שאלת חשיבותו של הסכסוך והשאלה העקרונית בו, הכל כמפורט בדב"ע שן/10-4, שן/11-4 המצוטט בפסקה 19 לעיל".<authorialNote eId="fnt_16" marker="16" placement="bottom">
+                      <p>דב"ע נז/68-4 ארגון סגל המחקר במערכת הביטחון – <organization eId="org_27" refersTo="#state-israel">מדינת ישראל</organization>, עבודה ארצי, כרך לא (3) 105 (ר' גם דב"ע שן/10-4 <organization eId="org_28" refersTo="#keren-hayesod">קרן היסוד</organization>, המגבית המאוחדת לישראל – הסתדרות האקדמאים במדעי החרה <noteRef class="sic" marker="כך במקור" placement="inline" href="#note_sic_7" refersTo="#sic_typo" /> והרוח, <inline name="lawReport">פד"ע כב' 111</inline>; דב"ע מח/2-4 הסתדרות המהנדסים – כור תעשיות בע"מ, <inline name="lawReport">פד"ע יט 279, 280-281</inline>).</p>
+                    </authorialNote>
+                  </p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_24">
+            <num>24.</num>
+            <content>
+              <p>עוד יש לתת את הדעת להלכה הפסוקה כי 'בכל מקרה ברור כי סכסוך קיבוצי אינו מצבור של סכסוכים אינדיבידואליים'.<authorialNote eId="fnt_17" marker="17" placement="bottom">
+                  <p><inline name="caseCitation">עס"ק (ארצי) 68503-05-19</inline> <organization eId="org_29" refersTo="#histadrut">הסתדרות העובדים הכללית החדשה</organization> – <organization eId="org_30" refersTo="#histadrut-maof">הסתדרות המעו"ף</organization> – ארגון הכבאים המקצועיים – <organization eId="org_31" refersTo="#state-israel">מדינת ישראל</organization> [פורסם בנבו] (13.11.2019).</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_25">
+            <num>25.</num>
+            <content>
+              <p>כיצד יש ליישם את ההלכות בדבר מיון סכסוכים, בענייננו?</p>
+              <p>לטענת המבקש, המשיבים הפרו את הוראות ה<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם הקיבוצי "עוז לתמורה"</ref>, עת העסיקו עובדי הוראה בהיקף שעות העולה על זה הקבוע ב<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם הקיבוצי "עוז לתמורה"</ref>, לרבות בעת יציאה לפעילויות חוץ כדוגמת "מסע ישראלי".</p>
+              <p>לכאורה, המדובר בשאלת יישום של הסכם קיבוצי, ועל כן הוא נופל בגדר סעיף <ref href="https://he.wikisource.org/wiki/חוק_בית_הדין_לעבודה#סעיף_24">24(א)(2)</ref> ל<ref href="https://he.wikisource.org/wiki/חוק_בית_הדין_לעבודה">חוק בית הדין לעבודה</ref>, התשכ"ה <noteRef class="sic" marker="כך במקור" placement="inline" href="#note_sic_8" refersTo="#sic_date" /> – 1969, שמגדיר סמכותו של בית הדין האזורי בסכסוך קיבוצי:<embeddedStructure eId="quote_3">
+                  <p>"בתובענה בין מי שיכולים להיות צדדים להסכם קיבוצי מיוחד כמשמעותו ב<ref href="https://he.wikisource.org/wiki/חוק_הסכמים_קיבוציים">חוק ההסכמים הקיבוציים</ref>, התשי"ז – 1957 (להלן – <def refersTo="#term_eb8de980">חוק ההסכמים הקיבוציים</def>), בעניין קיומו, תחולתו, פירושו, ביצועו או הפרתו של הסכם קיבוצי או הסדר קיבוצי אחר או בכל עניין אחר הנובע מהם, או בעניין תחולתו, פירושו, ביצועו או הפרתו של כל דין" (ההדגשה הוספה – י.כ).</p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_26">
+            <num>26.</num>
+            <content>
+              <p>יחד עם זאת, מקריאת בקשת הצד שהוגשה, קשה להימנע מהמסקנה כי אכן מדובר במצבור של תביעות אישיות. ובמה דברים אמורים?</p>
+              <p>בגוף הבקשה נטען כי מדובר בשבעה עובדי הוראה בבית הספר, אשר השתתפו ב"מסע ישראלי", אולצו לעבוד בשעות ארוכות החורגות מאלו הקבועות בהסכמים הקיבוציים הרלוונטיים, בעבודת לילה ובמנוחה שבועית (סעיפים 2-5 לבקשת הצד).</p>
+              <p>מעבר לכך עתר המבקש לתשלום מלוא הסכומים המגיעים לעובדי ההוראה לפי <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>, בנוסף לגמולים אחרים הקיימים בהסכמים הקיבוציים המיוחדים, אשר אינם נותנים את המענה השלם למקרה של הפרה בוטה כפי שזו התרחשה במקרה דנא. על כן, המבקש טוען כי יש לפעול בהתאם להוראות <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref> ולשלם את הגמול המתאים כאמור בסעיפים 16 ו-17 לחוק שעות עבודה ומנוחה (סעיף 54 לבקשת הצד).</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_27">
+            <num>27.</num>
+            <content>
+              <p>עיקר הבקשה נוגעת לגמול לו זכאים אותם עובדי הוראה בבית הספר, אשר נטלו חלק בפעילות המסע, ולא לטענה עקרונית בדבר יישום <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref>, יהיה מעמדו המשפטי אשר יהא, כפי שנפרט בהמשך. עיקר טענות הארגון היו לגבי התשלום לו "זכו" אותם עובדי הוראה, אשר לטענת המבקש אינו מהווה את מלוא הסכומים המגיעים להם לפי חוק שעות עבודה ומנוחה (סעיפים 53-57 לבקשת הצד).</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_28">
+            <num>28.</num>
+            <content>
+              <p>מכאן שיש לקבל את טענות המשיבים כי הסעד ההצהרתי הנוגע לתחולתו, ביצועו או פירושו של הסכם קיבוצי ("<concept eId="con_32" refersTo="#reform_oz">עוז לתמורה</concept>"), הינו כסות למחלוקת האמיתית שהינה סכסוך פרט, שעל פי טיבו, אינו נכנס לגדרי סעיף <ref href="https://he.wikisource.org/wiki/חוק_בית_הדין_לעבודה#סעיף_24">24(א)(2)</ref> ל<ref href="https://he.wikisource.org/wiki/חוק_בית_הדין_לעבודה">חוק בית הדין לעבודה</ref>.</p>
+              <p>גם אם יזכה המבקש בדינו ויינתן סעד הצהרתי הקובע כי המשיבים לא יישמו את הוראות <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref> באופן הנכון, לא יהיה מנוס מניהול הליך אישי שיכלול בחינת הגמול לו זכאים אותם עובדי הוראה שנטלו חלק במסע.</p>
+              <p>בנסיבות אלה, אין מקום לניהול הסכסוך בדרך של הליך קיבוצי, שעה בה מדובר בסכסוך פרטני, הנוגע לקבוצה מצומצמת של עובדים, ולפיכך יש מקום למחוק את הבקשה שהוגשה, על הסף.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_29">
+            <num>29.</num>
+            <content>
+              <p>זאת ועוד, מעיון בבקשת הצד עולה כי המבקש מתייחס ל<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref> באופן מגמתי, שעה שציטט רק את הסעיפים העוסקים במסגרת העבודה השבועית של עובדי ההוראה המועסקים בהתאם להוראות ההסכם, אך נמנע מלהתייחס במסגרת הבקשה להוראות הספציפיות אשר נכללו במסגרת <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם 2011</ref>, אשר עוסקות בתגמולי עובדי ההוראה בעד ליווי טיולים ופעילויות חוץ (פרק ג/1, סעיפים 18-24 לבקשת הצד).</p>
+              <p>באורח פלא, המבקש אינו מצטט בבקשת הצד את <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">פרק 21 להסכם 2011</ref>, הקובע את שיטת תגמול עובדי ההוראה המועסקים במסגרת הרפורמה בעבור ליווי טיולים ופעילויות חוץ בית ספריות, ולעומת זאת בחר להתייחס ל<ref href="/akn/il/act/collectiveAgreement/2014-06-26/2014-06-26-oz-latmura-bagrut-reform-amendments/!main">הסכם הקיבוצי מיום 26.6.2014</ref> העוסק במבנה שבוע העבודה של מורה ברפורמה.</p>
+              <p>נציין כי אין ב<ref href="/akn/il/act/collectiveAgreement/2014-06-26/2014-06-26-oz-latmura-bagrut-reform-amendments/!main">הסכם 26.6.2014</ref> כדי לסייע לטענותיו של המבקש, שכן הסכם זה אינו מתייחס ואינו משנה כהוא זה את ההסכמות בעניין תגמול עובדי הוראה על טיולים ופעילויות חוץ, כפי שאלה באו לידי ביטוי במסגרת <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם 2011</ref>.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_30">
+            <num>30.</num>
+            <content>
+              <p>פועל יוצא מכל המקובץ הוא כי הלכה למעשה עותר המבקש בבקשה לשלם לעובדי ההוראה שהשתתפו במסע את הגמול המתאים לפי <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>, ולא לפי <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref> (סעיפים 54-55 לבקשת הצד).</p>
+              <p>לשון אחר, בקשת הצד שהגיש הארגון אינה נשענת על הוראה מפורשת ב<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref> (וניתן אף לומר שהבקשה מתעלמת מ<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם 2011</ref>), ולכן גם מטעם זה מצאנו כי אין המדובר בהליך שראוי להתנהל כהליך קיבוצי.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_31">
+            <num>31.</num>
+            <content>
+              <p>מכל הנימוקים הללו, מסקנתנו הינה כי שאלת יישומם בפועל של ההסכמים הקיבוציים, הינה טפלה לסעד האמיתי המבוקש, שהוא סעד כספי לעובדי ההוראה שהשתתפו במסע לפי <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>.</p>
+              <p>דוגמה לכך הביא <organization eId="org_33" refersTo="#supreme">בית המשפט העליון</organization> בפרשת רשות הנמלים בישראל:<authorialNote eId="fnt_18" marker="18" placement="bottom">
+                  <p><inline name="caseCitation">בג"צ 289/79</inline> רשות הנמלים בישראל – <organization eId="org_34" refersTo="#nlc">בית הדין הארצי לעבודה</organization>, <inline name="lawReport">פ"ד לד (2) 141</inline>.</p>
+                </authorialNote>
+                <embeddedStructure eId="quote_4">
+                  <p>"עצם העובדה שבהליך פלוני מתעוררת שאלת קיומו של סכסוך קיבוצי אין בה כדי להצביע על כך כי אותו הליך הוא הליך בסכסוך קיבוצי, שכן גם במסגרתו של הליך היחיד עשויה להתעורר שאלה הקשורה לסכסוך קיבוצי. טול את המקרה בו תובע עובד את מעבידו לתשלום שכרו. זה בוודאי הליך היחיד. במשפט מתגונן המעביד בטענה כי הוא אינו חייב בתשלום השכר, שכן העובד השתתף בשביתה והשתתפות זו הביאה להשעיתו של חוזה העבודה האינדיבידואלי, ולהשעיית חובת תשלום השכר. בית הדין יצטרך לברר את השאלה אם התקיימה שביתה ואם העובד השתתף בה. בירור זה עניינו הסכסוך הקיבוצי, אך אין בכך כדי להפוך את ההליך להליך בסכסוך הקיבוצי. אכן, כדי שהליך יהיה הליך בסכסוך הקיבוצי – אשר הצדדים לו הם על כן הצדדים לסכסוך הקיבוצי – מן הדין הוא כי ההליך יהא מכוון אל הסכסוך הקיבוצי עצמו, וכי הוא יתייחס אליו עצמו".</p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_32">
+            <num>32.</num>
+            <content>
+              <p>בטרם סיום נציין התרשמותנו כי אין זה יד המקרה שהבקשה נסובה סביב בית ספר יחיד בעיר אילת ובעניינם של מספר מצומצם של עובדי הוראה מבית הספר שיצאו למסע (כאשר המבקש נמנע מלפרט אודות זהותם, בשל הטענה לחשש לביטחונם התעסוקתי), עניין זה יפורט בהרחבה בפרק הבא.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_33">
+            <num>33.</num>
+            <content>
+              <p>כללו של דבר: מכל הנימוקים המפורטים לעיל, יש מקום להורות על מחיקת הבקשה שהוגשה על הסף.</p>
+              <p>על אף שניתן היה לסיים את פסק הדין כבר כאן, נוכח טענות נוספות שהועלו והעדויות שנשמעו, מצאנו להידרש לנושאים נוספים כפי שנפרט להלן, אשר יש בהם להביא למסקנה כי דין בקשת הצד להידחות.</p>
+            </content>
+          </paragraph>
+        </hcontainer>
+        <hcontainer eId="hcont_5" name="part">
+          <heading>העדר ניקיון כפיים</heading>
+          <paragraph eId="para_34">
+            <num>34.</num>
+            <content>
+              <p>במסגרת הדיון בבקשת הצד, על בית הדין לבחון האם קיימים שיקולים שלא להיעתר לבקשה, היינו: האם בא המבקש ביושר, בניקיון כפיים או שמא העלים עובדות חשובות מידיעת בית הדין.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_35">
+            <num>35.</num>
+            <content>
+              <p>כפי שציינו לעיל, לאחר שעיינו בראיות שהונחו בפנינו ושמענו את העדויות, התרשמנו כי אין זה יד המקרה שבקשת הצד (במקורה), הוגשה גם כנגד הגב' הראל ועסקה בבית הספר רבין באילת – אותו ניהלה הגב' הראל.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_36">
+            <num>36.</num>
+            <content>
+              <p>המבקש גילה טפח והסתיר טפחיים, כאשר העלים עובדות חשובות מבית הדין, בכל הנוגע לסכסוך הפנימי בין נציג המבקש בעיר אילת – מר אריה אלון (להלן: "מר אלון"), לבין הגב' הראל. המבקש התייחס לנושא זה רק בשלבים מתקדמים של ההליך, אולם במסגרת בקשת הצד נמנע מלפרוש את מלוא התשתית העובדתית הרלוונטית.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_37">
+            <num>37.</num>
+            <content>
+              <p>המשיבה 1 צירפה לתשובתה לבקשת הצד ראיות רבות המצביעות על יחסים עכורים ביותר בין מר אלון לגב' הראל, החל במכתבים ששולח מר אלון למורי בית הספר ובהם הוא מציג את מנהלת בית הספר – הגב' הראל, כמי שנוהגת לרדות בצוות המורים, תוך התבטאויות קשות ופוגעניות. לשם הדוגמא, כך כתב מר אלון במכתבו למורי בית הספר, מיום 21.10.2015:<authorialNote eId="fnt_19" marker="19" placement="bottom">
+                  <p>נספח 1 לתשובת המשיבה 1.</p>
+                </authorialNote>
+                <embeddedStructure eId="quote_5">
+                  <p>"...</p>
+                  <p>שמחה, שולטת היטב בפרטי הסכמי השכר-עוז ואופק- שליטה יוצאת דופן הראויה להערכה. ברם, שליטה זו מנוצלת באופן ציני וכוחני...</p>
+                  <p>הפחד מפניה מאפשר ניצול, משל היו עבדים נרצעים ושחפות חרופות...</p>
+                  <p>"כליאת" רכזי מקצוע בניגוד לרצונם בביתן 4 כמו גם דברי התוכחה שהושמעו ע"י מנהלת ביה"ס במעמד מביש זה, בטונים צורמים וזאת בלשון המעטה, אינם יכולים לעבור לסדר היום ולא יעברו".</p>
+                </embeddedStructure>
+              </p>
+              <p>המשיבה 1 צירפה גם את המכתב שכתבה גב' הראל למפקחת בית הספר ולראש מינהל החינוך <organization eId="org_35" refersTo="#eilat-municipality">בעיריית אילת</organization>, ביום 23.10.2015,<authorialNote eId="fnt_20" marker="20" placement="bottom">
+                  <p>נספח 2 לתשובת המשיבה 1.</p>
+                </authorialNote> בו ציינה כי לאור השתלחותו של מר אלון, הגובלת בהפצת שקרים ועל מנת להגן על זכויותיה, דורשת היא לקבל ייעוץ משפטי בעניין.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_38">
+            <num>38.</num>
+            <content>
+              <p>צורפו גם מכתבים של צוות המורים בבית הספר לראש העיר אילת ולראש מינהל החינוך ולמפקחת בית הספר, בהם הביעו הסתייגות מהדברים שנכתבו בשמם של מורי בית הספר וללא הסכמתם ובתוך כך הסתייגות מקיומה של התנהלות בלתי תקינה מצידה של הגב' הראל, תוך הבעת מורת רוח בכל הקשור להתבטאויותיו של מר אלון תוך שימוש ציני במוטיבים מהשואה כפי שכתב נציג הארגון באילת במכתבו: "כליאת" רכזי מקצוע בניגוד לרצונם בביתן 4... אנו רואים בחומרה רבה וכחציית גבולות. אמירה מביישת כנגד אשת חינוך בכירה המנהלת בית ספר יהודי ישראלי".<authorialNote eId="fnt_21" marker="21" placement="bottom">
+                  <p>נספחים 5-8 לתשובת המשיבה 1.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_39">
+            <num>39.</num>
+            <content>
+              <p>הדברים הגיעו לשיאם, כאשר במועד הסמוך למועד בו יצא המסע אל הפועל, הגיש מר אלון תביעת לשון הרע כנגד הגב' הראל (חודש לפני היציאה למסע – ביום 10.9.2017). ביום 26.11.2017 פנתה הגב' הראל לראש העיר אילת, מר מאיר יצחק הלוי, במכתב בו היא מגוללת את השתלשלות העניינים אשר שיאה בהגשת התביעה האישית כנגדה ותוך שהיא מבקשת כי תעשה פניה מטעם העירייה למנהלת המחוז <organization eId="org_36" refersTo="#moe">במשרד החינוך</organization>, על מנת שהגב' הראל תוכל להגיש כנגד מר אלון תביעה שכנגד.<authorialNote eId="fnt_22" marker="22" placement="bottom">
+                  <p>נספח 10 לתשובת המשיבה 1.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_40">
+            <num>40.</num>
+            <content>
+              <p>המסכת העובדתית המפורטת לעיל לא קיבלה כל התייחסות בבקשת הצד, אף לא ברמז.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_41">
+            <num>41.</num>
+            <content>
+              <p>במהלך חקירתו הנגדית טען מר אלון כי מדובר בתביעות הדדיות ואין לזה כל קשר לנושא "מסע ישראלי". ברם, מר אלון לא נתן כל הסבר המניח את הדעת לסמיכות הזמנים, שעה שהגיש את תביעת לשון הרע כנגד הגב' הראל בחודש 9/2017 – חודש אחד לפני היציאה למסע.<embeddedStructure eId="quote_6">
+                  <p>"ש. הגשת תביעה אזרחית נגד שמחה נכון?</p>
+                  <p>ת. סליחה?</p>
+                  <p>ש. הגשת תביעה אזרחית נ' שמחה הראל נכון?</p>
+                  <p>ת. אנחנו הגשנו תביעות הדדיות, על רקע של הוצאת דיבה הרבה קודם. אין לזה שום קשר לתביעה שהגיש <organization eId="org_37" refersTo="#irgun-hamorim">ארגון המורים</organization> בנושא מסע ישראלי, שום קשר. דרך אגב, התביעה נגד שמחה הדדית הסתיימה כבר מזמן. כך שהיא לא רלוונטית פה".<authorialNote eId="fnt_23" marker="23" placement="bottom">
+                      <p>עמ' 69 לפרוטוקול, ש' 20-30.</p>
+                    </authorialNote>
+                  </p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_42">
+            <num>42.</num>
+            <content>
+              <p>לא ניתן להתעלם מהעובדה שבקשת הצד הוגשה כנגד <organization eId="org_38" refersTo="#eilat-municipality">עיריית אילת</organization>, <organization eId="org_39" refersTo="#moe">משרד החינוך</organization> וכנגד הגב' הראל. הגב' הראל הגישה בקשה לסילוק על הסף בטענה לחוסר סמכות עניינית והיעדר סעד משפטי בבקשה שהוגשה נגדה.</p>
+              <p>המבקש התנגד בתוקף לסילוק הבקשה על הסף כנגד הגב' הראל, תוך שטען: "אין ולא ייתכן מצב בו מנהל בית ספר, המצוי בראש ההיררכיה הבית ספרית מתוקף תפקידו, ינהג בעובדי ההוראה שבבית ספרו, כברכוש, בצורה פסולה ותוך רמיסת זכויותיהם הבסיסיות ביותר ויטען כי הוא מוגן מכל תביעה אישית ומכל אחריות כלשהי בגין מעשים חמורים כפי אלו שפורטו בבקשה לסכסוך קיבוצי".<authorialNote eId="fnt_24" marker="24" placement="bottom">
+                  <p>סעיף 8 לתגובת המבקש לבקשה לסילוק על הסף שהגישה הגב' הראל.</p>
+                </authorialNote>
+              </p>
+              <p>רק במסגרת הדיון שהתקיים ביום 6.2.2019, ונוכח התערבות בית הדין, צורפה גב' הראל כצד נדרש ולא כמשיבה פורמלית לבקשה.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_43">
+            <num>43.</num>
+            <content>
+              <p>המשיבים טענו כי ההליך דנן הינו צעד נוסף במסגרת הצעדים בהם נקט מר אלון – נציג המבקש בעיר אילת, אשר מטרתם היתה להביא להדחתה של הגב' הראל, והיא העומדת בבסיס הבקשה ולא טובת מורי בית הספר וזכויותיהם של עובדי הוראה שיצאו למסע ישראלי, כפי שמנסה המבקש לצייר במסגרת הבקשה.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_44">
+            <num>44.</num>
+            <content>
+              <p>לא ניתן להתעלם מהעובדה שהמבקש נמנע מלפרוש במסגרת בקשת הצד את מלוא התשתית העובדתית הרלוונטית, כאשר לא הציג בפני בית הדין את התמונה המלאה, אלא רק את התמונה הנוחה לו. המבקש לא גילה ב"זמן אמת" – עת הוגשה בקשת הצד, כי נציגו בעיר אילת – מר אלון, הגיש תביעת לשון הרע כנגד הגב' הראל בחודש 9/2017 – חודש אחד בלבד לפני היציאה למסע ישראלי, ואף לא גילה את מערכת היחסים העכורה ביניהם כפי שעולה מהראיות שצורפו לתשובת המשיבה 1.</p>
+              <p>אם אין כל קשר בין התביעה האישית שהגיש מר אלון כנגד הגב' הראל להליך דנן, ישאל השואל איזו סיבה המניחה את הדעת יש לצירוף הגב' הראל כבעלת דין בסכסוך קיבוצי?!</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_45">
+            <num>45.</num>
+            <content>
+              <p>ההליך הקיבוצי והסעדים להם עתר המבקש במסגרת ההליך, מחייבים את העותר לבוא בידיים נקיות ולפרט את מלוא העובדות בפני בית הדין, ללא כחל וסרק. המבקש נמנע מלפרט במסגרת בקשת הצד שהגיש, עובדות חשובות ומהותיות שיש בהן כדי להצביע על שיקולים זרים, על רקע סכסוך אישי בין מר אלון לגב' הראל – וללא כל קשר לשיקולים פדגוגיים או שיקולים ענייניים אחרים. התנהלות שכזו מצד המבקש, הגובלת בחוסר תום לב, אינה מצדיקה מתן סעדים להם עתר המבקש במסגרת הליך קיבוצי.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_46">
+            <num>46.</num>
+            <content>
+              <p>נוכח היעדר ניקיון הכפיים, אין מקום ליתן למבקש הסעדים להם עתר במסגרת ההליך הקיבוצי.</p>
+            </content>
+          </paragraph>
+        </hcontainer>
+        <hcontainer eId="hcont_6" name="part">
+          <heading>שיהוי</heading>
+          <paragraph eId="para_47">
+            <num>47.</num>
+            <content>
+              <p>בעניין תלמוד תורה<authorialNote eId="fnt_25" marker="25" placement="bottom">
+                  <p><inline name="caseCitation">ע"א 6805/99</inline> תלמוד תורה הכללי והישיבה הגדולה עץ החיים בירושלים – הוועדה המקומית לתכנון ולבנייה בירושלים, פד נז (5) 433.</p>
+                </authorialNote> נקבעו הדברים הבאים:<embeddedStructure eId="quote_7">
+                  <p>"השתהות בהגשת תביעה אינה, כשלעצמה, שיהוי כמובנו במשפט. שיהוי בתוך תקופת ההתיישנות נוצר מקום שיש בהשתהות בפנייה לבית המשפט משום שימוש לא נאות בזכות התביעה הנתונה לתובע ופגיעה בציפייה הלגיטימית של הנתבע שלא להיתבע – שימוש המגיע כדי ניצול לרעה של ההליך השיפוטי".</p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_48">
+            <num>48.</num>
+            <content>
+              <p>המשיבה 1 טענה כי המדובר בבקשה אשר הוגשה בשיהוי משמעותי, אשר כלל לא ניתן לו הסבר המניח את הדעת – זאת מקום בו העיד נציג המבקש – מר אלון כי שאלת אופן העסקת עובדי ההוראה במסגרת מסע ישראלי הובאה לפתחו ולידיעת הארגון, זמן רב טרם הגשת הבקשה דנא.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_49">
+            <num>49.</num>
+            <content>
+              <p>חרף העובדה שאין זו הפעם הראשונה בה נטל בית הספר רבין חלק בפעילות חינוכית זו (שכן היתה זו השנה החמישית בה יצא בית הספר למסע), באף אחת מהפעמים הקודמות בהן יצא בית הספר למסע לא נערכה פניה מאת המבקש בעניין זה, כל שכן הוגשה בקשת צד בסכסוך קיבוצי העוסקת בעניין זה.</p>
+              <p>וכך הדברים עלו במהלך חקירתו של מר אלון:<authorialNote eId="fnt_26" marker="26" placement="bottom">
+                  <p>פרוטוקול מיום 8.9.2019, עמ' 70, ש' , 28-35; הדגשות הוספו, י.כ.</p>
+                </authorialNote>
+                <embeddedStructure eId="quote_8">
+                  <p>"עו"ד סטרשנוב: שאלתי: התלונות על מסע ישראלי בשבת עלו לא ב-2017, הם גם עלו לפני והעידו על זה כאן חלק מחברי הוועד מבתי הספר השונים.</p>
+                  <p>העד: ברגע שתיכון גולדווסר ותיכון רבין ירדו מסיבות, גם תכניות וחוסר ארגון לטענתם וגם מהלחץ של המורים, נוצר מצב פתאום שיש בית ספר שחבר'ה, אנחנו נכבוש את ההר ולא משנה מה יקרה.</p>
+                  <p>ש. אז השאלה שלי, אם הטענות עלו לפני 2017, למה הגשת את הבקשה רק במאי?</p>
+                  <p>ת. את אותה היית שואל מה היה קורה אם היינו מגישים ב-2016 ולא ישר בפעם הראשונה אז בפעם הראשונה דורון תיאר שהיתה התלהבות ראשונית וכו'...".</p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_50">
+            <num>50.</num>
+            <content>
+              <p>הפסיקה הכירה בנסיבות בהן עצם שיהוי ניכר בהגשת הליכים משפטיים הנוגעים להסכמים קיבוציים מצדיק, כשלעצמו, דחייתם על הסף.<authorialNote eId="fnt_27" marker="27" placement="bottom">
+                  <p><inline name="caseCitation">סק"כ 51/09</inline> סאוט אלעמל – שר התעשייה המסחר והתעסוקה (3.1.12); והאסמכתאות שם.</p>
+                </authorialNote> בהקשר זה נציין שוב כי בית הספר רבין יצא בשנת 2017 בפעם החמישית למסע ישראלי, וכפי שעלה מעדותו של מר אלון שאלת אופן העסקת עובדי ההוראה במסגרת מסע ישראלי הובאה לפתחו זמן רב טרם הגשת ההליך הקיבוצי. התנהלות זו מלמדת על שיהוי ניכר בהגשת ההליכים ולא מצאנו בנסיבות שכאלה להושיט למבקש הסעדים המבוקשים.</p>
+            </content>
+          </paragraph>
+        </hcontainer>
+        <hcontainer eId="hcont_7" name="part">
+          <heading>לגופו של עניין – המשיבה 1 הוכיחה כי פעלה בהתאם להוראות ההסכמים הקיבוציים הרלוונטיים</heading>
+          <paragraph eId="para_51">
+            <num>51.</num>
+            <content>
+              <p>ראשית, נבקש לציין כי הבקשה והסעדים להם עתר המבקש עלולים לשמוט את הקרקע מתחת להסכמים הקיבוציים עליהם מושתתים יחסי העבודה, ובפרט <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref>, ונבאר.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_52">
+            <num>52.</num>
+            <content>
+              <p>במסגרת פסק דינו של <organization eId="org_40" refersTo="#nlc">בית הדין הארצי</organization> בעניין <organization eId="org_41" refersTo="#local-government">מרכז השלטון המקומי</organization>
+                <authorialNote eId="fnt_28" marker="28" placement="bottom">
+                  <p><inline name="caseCitation">סק"כ 72716-07-19</inline> <organization eId="org_42" refersTo="#local-government">מרכז השלטון המקומי</organization> בישראל – <organization eId="org_43" refersTo="#irgun-hamorim">ארגון המורים בתי הספר העל יסודיים ובמכללות</organization> (מיום 28.8.19), הדגשה הוספה; י.כ.</p>
+                </authorialNote>, אגב דיון בטענת הארגון לפיה, עובדי ההוראה נדרשים לשמור בלילות במסגרת פעילויות חוץ, נקבעו הדברים הבאים:<embeddedStructure eId="quote_9">
+                  <p>"הודעה מיום 19.8.2019 בעניין שמירה בטיולים: על פי האמור בהודעה "עובדי ההוראה בחינוך העל יסודי נאלצים בעל כורחם לבצע מטלות של שמירה לילית בפעילויות חוץ בית ספריות הכוללות לינה, וזאת לאחר עבודה מאומצת של 12 – 16 שעות, בזמן בו הילדים ישנים. המדובר בתפקיד ללא שיש להם הכשרה לשמירה, ללא תגמול, ותוך פגיעה חמורה בעירנותם ותנאי עבודתם. התמורה בעד פעילות חוץ בית ספרית הכוללת לינה הוסדרה ב<ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם עוז לתמורה</ref> משנת 2011. משלא הוכח שחל שינוי במטלות של המורים בפעילות חוץ בית ספרית הכרוכה בלינה, הרי שבין אם מדובר בדרישה לתגמול נוסף ובין אם מדובר בדרישה לשינוי מתכונת העבודה מדובר הן בדרישה בעניין המוסדר בהסכם והן בדרישה המגדילה את עלות ההעסקה. על כן, נוכח הוראת השקט התעשייתי ב<ref href="/akn/il/act/collectiveAgreement/2018-03-14/2018-03-14-oz-latmura-wage-agreement-2017-2022/!main">הסכם 2018</ref> הודעה זו אינה כדין".</p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_53">
+            <num>53.</num>
+            <content>
+              <p>ללמדך כי נושא השמירה בלילות, שהוא אחד מהנושאים המרכזיים שעלו בבקשת הצד, צריך להיעשות בהתאם להוראות ההסכמים הקיבוציים החלים על הצדדים, קרי – <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם 2011</ref>, ואין מקום לפתוח נושא זה במסגרת ההליך דנן.</p>
+              <p>אנו ערים לטענות המבקש כי <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם 2011</ref> אינו נותן מענה לעניין תשלום גמול עבודה במנוחה שבועית. זאת לנוכח אופיו של מסע ישראלי המתפרש על פני שבעה ימים, כך שיש לשלם לעובדי ההוראה שיצאו למסע בהתאם ל<ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>. ברם, עסקינן בניסיון של הארגון להשיג על תוקפו של <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם 2011</ref>, חרף העובדה כי הסכם זה יושם במשך מספר שנים, ובנוגע ל"מסע ישראלי" בפרט.</p>
+              <p>מטעמים אלה אף נדחתה על ידי <organization eId="org_44" refersTo="#supreme">בית המשפט העליון</organization>
+                <authorialNote eId="fnt_29" marker="29" placement="bottom">
+                  <p><inline name="caseCitation">בג"צ 364/61</inline> פלברובוים – הממונה הראשי על יחסי העבודה; הדגשה הוספה, י.כ.</p>
+                </authorialNote> עתירה שעניינה תשלום גמול עבודה במנוחה השבועית, מכוח <ref href="https://he.wikisource.org/wiki/חוק_שעות_עבודה_ומנוחה">חוק שעות עבודה ומנוחה</ref>, שהתבססה על ניסיון להשיג על תוקפו של סעיף בהסכם הקיבוצי. וכך נקבע בפרשה זו, והדברים אף יפים למקרה שלפנינו:<embeddedStructure eId="quote_10">
+                  <p>"המבקשים ידעו על קיום ההסכם הקיבוצי המקיף את הרוב המכריע של עובדי בתי החולים בארץ ונהנו מברכתו במשך תקופה ארוכה לפני שהחליטו לערער על החלק הנראה להם כמקפח זכות שלהם, והם מביאים את עתירתם בפנינו בנקודה זו רק כעבור תקופה של למעלה משנתיים וחצי. כאמור, ההסכם הוא תוצאה של משא ומתן קולקטיבי אשר הסדיר את הבעיה לחלוטין הן ביחס לעבר והן ביחס לעתיד תוך ויתורים הדדיים כשהטוב והרע שבו לעובדים כרוכים ואחוזים יחדיו ואינם ניתנים להפרדה. המבקשים בחרו ליהנות מהזכויות שההסכם מעניק להם במשך תקופה ארוכה ואיחרו את המועד בפנייתם אלינו מכדי שנראה לנכון להושיט להם הסעד המבוקש העלול להשמיט את הקרקע מתחת להסדר כללי הפועל ומחייב, למעלה משנתיים וחצי, מאות ואלפים מלבדם, כנראה לשביעות-רצון הכל".</p>
+                </embeddedStructure>
+              </p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_54">
+            <num>54.</num>
+            <content>
+              <p>בענייננו, אין המדובר בסטייה מהוראות ההסכמים הקיבוציים החלים על הצדדים, כפי שטוען המבקש, אלא ההיפך הוא הנכון. במסגרת תלוש השכר לחודש 11/2017 שולם למורים המועסקים על ידי המשיבה 1 תגמול בעבור ליווי המסע. בנוסף, במסגרת תלוש השכר לחודש 4/2018 השלימה המשיבה 1 לכל אחד מהמורים תגמול נוסף עבור יום המנוחה. עוד הפנתה המשיבה 1 לכך שאחת מבין המורות שהשתתפו במסע, מועסקת בהתאם להסכם קיבוצי מוקדם, אשר נחתם בשנת 1996<authorialNote eId="fnt_30" marker="30" placement="bottom">
+                  <p>נספח 5 לבקשת הצד.</p>
+                </authorialNote>, בין אורט ישראל לבין המשיבה 1. בהתאם להוראות הסכם זה, זכאים המורים החוסים תחת ההסכם לתמורה גבוהה יותר בעבור ליווי טיולים ופעילות חוץ, תמורה ששולמה במלואה בהתאם להוראות אותו הסכם קיבוצי.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_55">
+            <num>55.</num>
+            <content>
+              <p>במסגרת חקירת עדי המשיבה 1 עלה כי מיד בסמוך לאחר תום המסע, נערך תחשיב אשר במסגרתו הובאו בחשבון שעות הפעילות של עובדי ההוראה במסגרת המסע, תחשיב שנערך בהתאם ובכפוף להוראות <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם 2011</ref>, והמשיבה שילמה לעובדי ההוראה את התגמול הנוסף לו הם היו זכאים<authorialNote eId="fnt_31" marker="31" placement="bottom">
+                  <p>עמ' 83-84; עמ' 88, ש' 9-34 לפרוטוקול מיום 9.9.2019.</p>
+                </authorialNote>. סוגיית האופן שבו שילמה המשיבה 1 לעובדי ההוראה שיצאו למסע בשנת 2017, פורט בתצהירה ובעדותה של הגב' אושרה יהודה, אשר משמשת כמנהלת מחלקת כוח אדם בהוראה במנהל שח"ק, <organization eId="org_45" refersTo="#eilat-municipality">בעיריית אילת</organization>.</p>
+              <p>גב' יהודה העידה כי התשלום לעובדי ההוראה שנטלו חלק במסע, נעשה בהתאם להבנתה את אופן התשלום הקבוע בהוראות <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם 2011</ref>. בנוסף, לאחר פנייה מצד מר אלון, הוחלט על תשלום נוסף בגין יום השבת, אשר הועבר במסגרת תלוש שכר 4/2018.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_56">
+            <num>56.</num>
+            <content>
+              <p>התעקשות ב"כ המבקש לחקור בחקירת שתי וערב את עדי המשיבה 1<authorialNote eId="fnt_32" marker="32" placement="bottom">
+                  <p>ר' גם עדות ד"ר גניאל דרורי, עמ' 37-38, פרוטוקול מיום 9.9.2019.</p>
+                </authorialNote>, בכל הנוגע לשאלה האם חושבו התגמולים בצורה הנכונה, מחזקת דווקא את המסקנה שאין המדובר בסכסוך בעל מאפיינים קיבוציים, אלא כי הסעד האמיתי הוא סעד כספי.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_57">
+            <num>57.</num>
+            <content>
+              <p>למען הסר ספק נדגיש, כי נקודת המוצא היא שבית הדין אינו מתערב בתוכנם של הסכמים קיבוציים וקעקוע הבסיס עליהם נחתמו. משפט העבודה מכיר באוטונומיה הנתונה לצדדים ליחסי העבודה הקיבוציים במקום העבודה לקבל את ההסדר המשפטי המעגן את תנאי העבודה שיחולו עליהם<authorialNote eId="fnt_33" marker="33" placement="bottom">
+                  <p><inline name="caseCitation">ע"ע (ארצי) 43426-08-14</inline> כץ – אל על (14.1.2018).</p>
+                </authorialNote>. בשים לב להוראותיו של <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main#art_21">סעיף 21 להסכם 2011</ref> ולעובדה לפיה המשיבה 1 הציגה ראיות ועדויות לפיהן שילמה את התגמול בהתאם להבנתה את הוראות <ref href="/akn/il/act/collectiveAgreement/2011-08-14/2011-08-14-oz-latmura-founding-agreement/!main">הסכם 2011</ref>, הרי שאין המדובר באחד מאותם מקרים חריגים ויוצאי דופן, המצדיקים התערבותו של בית הדין בהוראות הסכם קיבוצי.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_58">
+            <num>58.</num>
+            <content>
+              <p>למעלה מכך נציין התרשמותנו מהראיות שהוצגו בפנינו, כי לא נפל פגם בהתנהלות בית הספר והמשיבה 1, בכל הנוגע ליציאת בית הספר למסע ישראלי בשנת 2017, הוכח כי אישור היציאה לפעילות במסגרת המסע, נעשו בהתאם לאישור <organization eId="org_46" refersTo="#moe">משרד החינוך</organization>, כמפורט באישור מנהל הטיולים <organization eId="org_47" refersTo="#moe">במשרד החינוך</organization>, ובאישור המפקחת על בית הספר מטעם <organization eId="org_48" refersTo="#moe">משרד החינוך</organization>, במתווה הכולל את יום השבת<authorialNote eId="fnt_34" marker="34" placement="bottom">
+                  <p>נספחים ה' – ז' לתשובת המשיב 2.</p>
+                </authorialNote>.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_59">
+            <num>59.</num>
+            <content>
+              <p>עוד נבקש להדגיש שהמבקש בחר להביא לעדות עדים אשר אינם רלוונטיים להליך, ביניהם בעלי תפקידים מבתי ספר אחרים בעיר אילת, אשר כלל לא השתתפו או לקחו חלק במסע ישראלי בבית הספר רבין, או גורמים בבית הספר רבין, אשר לא נטלו חלק פעיל במסע. דווקא אותם עובדי הוראה אשר השתתפו במסע לא הוזמנו לעדות מטעם המבקש באמתלא כי הם חוששים להעיד.</p>
+              <p>לשם הדוגמה נציין כי העד מטעם המבקש – מר אלכסנדר רברגר, העיד כי הוא אינו חלק מסגל ההוראה בבית הספר רבין וכי מעולם לא יצא למסע ישראלי כלשהו, ולא ראה את אותה הנחיה ולפיה יש לצאת למסע בשעה 06:00 בבוקר<authorialNote eId="fnt_35" marker="35" placement="bottom">
+                  <p>עמ' 56 לפרוטוקול מיום 8.9.2019, ש' 32-36.</p>
+                </authorialNote>.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_60">
+            <num>60.</num>
+            <content>
+              <p>המבקש טען כי פעילות מסע ישראלי בשבת הופסקה בקרב מוסדות חינוך אחרים בעיר אילת, זאת לאור תלונות עובדי ההוראה על העסקתם בשבת<authorialNote eId="fnt_36" marker="36" placement="bottom">
+                  <p>סעיף 11 לתצהיר מר דורון כהן.</p>
+                </authorialNote>. ברם, טענה זו נסתרה לחלוטין במסגרת תצהירה וחקירתה הנגדית של מנהלת בית הספר התיכון ע"ש גולדווסר, הגב' אפרת זקס, אשר העידה אודות הטעמים בגינם הופסקה ההתקשרות עם מנהלת המסע<authorialNote eId="fnt_37" marker="37" placement="bottom">
+                  <p>עמ' 17 לפרוטוקול מיום 8.9.19, ש' 25-26.</p>
+                </authorialNote>.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_62">
+            <num>62.</num>
+            <content>
+              <p>המבקש טען טענות "מן היקב ומן הגורן", כך למשל נטען כי עובדי ההוראה אשר יצאו למסע, אולצו לקחת בו חלק.</p>
+              <p>גב' מסוורי מרינה נחקרה אודות המכתב אותו כתבו עובדי ההוראה אשר יצאו למסע<authorialNote eId="fnt_38" marker="38" placement="bottom">
+                  <p>נספח 20 לתשובת המשיבה 1.</p>
+                </authorialNote>. גב' מסוורי העידה כי איש לא כפה עליה לצאת למסע הישראלי ולוחות הזמנים היו ידועים לה עוד קודם למועד בו נערך המסע<authorialNote eId="fnt_39" marker="39" placement="bottom">
+                  <p>עמ' 63 לפרוטוקול מיום 9.9.2019, ש' 14-26.</p>
+                </authorialNote>:<embeddedStructure eId="quote_11">
+                  <p>"קודם כל הגיעה לידיעתנו הנושא שמתנהל איזה שהוא משפט או איזשהי תביעה על כך שהכריחו אותנו לצאת למסע ישראלי ולא שאלו אותנו קודם לכן ושלא קיבלנו תשלום על הדברים ושלא היינו מבוטחות וכל מיני דברים כאלה. אותנו ברמה האישית זה קומם. כי אף אחד לא הכריח אותי לצאת למסע הישראלי ואני אומרת את זה כאן ועכשיו, בשביל התלמידים שלי אני אצא לאלף מסעות כאלה בהמשך, כי אני בתור בית ספר אני האמא ואני האבא שלהם, ואין סיכוי שבעולם שניתן לילדים האלה, עכשיו הם כבר סיימו לצערי, הם מתגייסים לצבא [...] אני אצא לעוד 20 אלף מסעות כאלה כדי להיות שם בשבילם, כדי להוביל אותם, כדי לשמור עליהם וכדי לוודא שלא יהיה שום דבר רע שיקרה להם".</p>
+                </embeddedStructure>
+              </p>
+              <p>באופן דומה העידה גם הגב' תקווה שרון.<authorialNote eId="fnt_40" marker="40" placement="bottom">
+                  <p>עמ' 76 לפרוטוקול, ש' 2-8.</p>
+                </authorialNote>
+              </p>
+            </content>
+          </paragraph>
+        </hcontainer>
+      </motivation>
+      <decision>
+        <hcontainer eId="hcont_8" name="part">
+          <heading>אחרית דבר</heading>
+          <paragraph eId="para_63">
+            <num>63.</num>
+            <content>
+              <p>די בטעמים שפירטנו בהרחבה לעיל, כדי להביא למסקנה כי דין בקשת הצד שהגיש המבקש – להידחות.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_64">
+            <num>64.</num>
+            <content>
+              <p>בבואנו לשקול את פסיקת ההוצאות והגם שהלכה היא שבמסגרת הליך קיבוצי אין פוסקים הוצאות, מצאנו כי המקרה שבפנינו חריג הוא. כפי שפירטנו במסגרת פסק הדין, נוכח התרשמותנו מהיעדר ניקיון כפיים מצד המבקש, התנהלות הגובלת בחוסר תום לב, אשר יש בה כדי להצביע על שיקולים זרים בנקיטת ההליך הקיבוצי, מצאנו לחייב המבקש לשלם למשיבים הוצאות משפט בסך 20,000 ₪, לכל אחת מהמשיבות, וזאת בתוך 30 יום ממועד קבלת פסק הדין.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_65">
+            <num>65.</num>
+            <content>
+              <p>זכות ערעור <organization eId="org_49" refersTo="#nlc">לבית הדין הארצי לעבודה</organization> בירושלים, בתוך 30 יום.</p>
+            </content>
+          </paragraph>
+        </hcontainer>
+      </decision>
+    </judgmentBody>
+    <conclusions>
+      <p>ניתן היום, י"ז כסלו תשפ"ב, (<docDate date="2021-11-21">21 נובמבר 2021</docDate>), בהעדר הצדדים ויישלח אליהם.</p>
+      <p><signature eId="signature_1">מר <person refersTo="#p_19486c41" as="#publicRepresentative">יוסף עובד</person> <role refersTo="#publicRepresentative">נציג ציבור (עובדים)</role></signature>
+      </p>
+      <p><signature eId="signature_2"><person refersTo="#p_64b17f49" as="#judge">יוחנן כהן</person>, <role refersTo="#judge">שופט</role></signature>
+      </p>
+      <p><signature eId="signature_3">מר <person refersTo="#p_f7a392f9" as="#publicRepresentative">דן ברקאי</person> <role refersTo="#publicRepresentative">נציג ציבור (מעסיקים)</role></signature>
+      </p>
+    </conclusions>
+  </judgment>
+</akomaNtoso>

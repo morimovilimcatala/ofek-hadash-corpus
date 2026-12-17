@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+  <judgment name="judgment" contains="originalVersion">
+    <meta>
+      <identification source="#repo-generator">
+        <FRBRWork>
+          <FRBRthis value="/akn/il/judgment/nlc/2025-01-29/national-labour-court-15589-05-24-strike-pay/!main" />
+          <FRBRuri value="/akn/il/judgment/nlc/2025-01-29/national-labour-court-15589-05-24-strike-pay" />
+          <FRBRdate date="2025-01-29" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRcountry value="il" />
+          <FRBRsubtype value="judgment" />
+          <FRBRnumber value="סק&quot;כ 15589-05-24" />
+          <FRBRname value="ארגון המורים נ' מדינת ישראל – שכר ראוי בתקופת עיצומים" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/il/judgment/nlc/2025-01-29/national-labour-court-15589-05-24-strike-pay/heb@/!main" />
+          <FRBRuri value="/akn/il/judgment/nlc/2025-01-29/national-labour-court-15589-05-24-strike-pay/heb@" />
+          <FRBRdate date="2025-01-29" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRlanguage language="heb" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/il/judgment/nlc/2025-01-29/national-labour-court-15589-05-24-strike-pay/heb@/!main.xml" />
+          <FRBRuri value="/akn/il/judgment/nlc/2025-01-29/national-labour-court-15589-05-24-strike-pay/heb@/!main.xml" />
+          <FRBRdate date="2026-08-27" name="generation" />
+          <FRBRauthor href="#repo-generator" as="#editor" />
+          <FRBRformat value="xml" />
+        </FRBRManifestation>
+      </identification>
+      <lifecycle source="#repo-generator">
+        <eventRef eId="e_judgment" date="2025-01-29" source="#repo-generator" type="generation" />
+        <eventRef eId="e_decision_1" date="2024-05-23" source="#repo-generator" type="generation" refersTo="#decision_1" />
+      </lifecycle>
+      <references source="#repo-generator">
+        <TLCOrganization eId="repo-generator" href="/ontology/organization/repo/akn-corpus" showAs="tools/akn_corpus.py" />
+        <TLCOrganization eId="court" href="/ontology/organization/il/national-labour-court" showAs="בית הדין הארצי לעבודה" />
+        <TLCOrganization eId="irgun-hamorim" href="/ontology/organization/il/irgun-hamorim" showAs="ארגון המורים" />
+        <TLCOrganization eId="state-israel" href="/ontology/organization/il/state" showAs="מדינת ישראל" />
+        <TLCOrganization eId="local-government" href="/ontology/organization/il/local-government-centre" showAs="מרכז השלטון המקומי" />
+        <TLCOrganization eId="moe" href="/ontology/organization/il/education-ministry" showAs="משרד החינוך" />
+        <TLCOrganization eId="mof" href="/ontology/organization/il/finance-ministry" showAs="משרד האוצר" />
+        <TLCOrganization eId="histadrut" href="/ontology/organization/il/histadrut" showAs="ההסתדרות הכללית" />
+        <TLCRole eId="role-memuneh-sachar" href="/ontology/role/il/memuneh-sachar" showAs="הממונה על השכר" />
+        <TLCPerson eId="p_a8cb930a" href="/ontology/person/il/a8cb930a" showAs="סיגל דוידוב-מוטולה" />
+        <TLCPerson eId="p_f4029e83" href="/ontology/person/il/f4029e83" showAs="רועי פוליאק" />
+        <TLCPerson eId="p_37a31c40" href="/ontology/person/il/37a31c40" showAs="אילן סופר" />
+        <TLCPerson eId="p_b1fe9efa" href="/ontology/person/il/b1fe9efa" showAs="יעל רון" />
+        <TLCPerson eId="p_3ea9454a" href="/ontology/person/il/3ea9454a" showAs="ירון לוינזון" />
+        <TLCPerson eId="p_a6407241" href="/ontology/person/il/a6407241" showAs="שרגא וייצמן" />
+        <TLCPerson eId="p_c9760fdf" href="/ontology/person/il/c9760fdf" showAs="דובי רם" />
+        <TLCPerson eId="p_2db095d9" href="/ontology/person/il/2db095d9" showAs="סיגל פעיל" />
+        <TLCPerson eId="p_07d8f640" href="/ontology/person/il/07d8f640" showAs="זוהר גיפס" />
+        <TLCPerson eId="p_7972d7ee" href="/ontology/person/il/7972d7ee" showAs="גיא מזרחי" />
+        <TLCPerson eId="p_048939e9" href="/ontology/person/il/048939e9" showAs="עידית לבוביץ שקד" />
+        <TLCPerson eId="p_f3038cff" href="/ontology/person/il/f3038cff" showAs="תמי דקל" />
+        <TLCPerson eId="p_13f45d13" href="/ontology/person/il/13f45d13" showAs="מנחם לפידור" />
+        <TLCTerm eId="term_60a200b2" href="/ontology/term/il/60a200b2" showAs="ארגון המורים" />
+        <TLCTerm eId="term_775d5aec" href="/ontology/term/il/775d5aec" showAs="הממונה" />
+        <TLCTerm eId="term_907c1aa7" href="/ontology/term/il/907c1aa7" showAs="החוזר" />
+        <TLCTerm eId="term_b796b0bd" href="/ontology/term/il/b796b0bd" showAs="ההנחיות" />
+        <TLCTerm eId="term_bcfc1d01" href="/ontology/term/il/bcfc1d01" showAs="ההחלטה" />
+        <TLCEvent eId="decision_1" href="/ontology/event/2025-01-29_national-labour-court_15589-05-24_strike-pay/decision-1" showAs="החלטה – צו זמני נגד הנחיית הממונה על השכר מיום 9.4.2024 בעניין שכר ראוי" />
+        <TLCRole eId="applicant" href="/ontology/role/applicant" showAs="המבקש" />
+        <TLCRole eId="respondent" href="/ontology/role/respondent" showAs="המשיב" />
+        <TLCRole eId="judge" href="/ontology/role/judge" showAs="שופט" />
+        <TLCRole eId="publicRepresentative" href="/ontology/role/public-representative" showAs="נציג ציבור" />
+        <TLCRole eId="lawyer" href="/ontology/role/lawyer" showAs="עורך דין" />
+        <TLCRole eId="author" href="/ontology/role/author" showAs="מחבר" />
+        <TLCRole eId="editor" href="/ontology/role/editor" showAs="עורך" />
+      </references>
+      <proprietary source="#repo-generator" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+        <repo:provenance>
+          <repo:uriScheme>REPO-LOCAL CONVENTION. Israel has no official Akoma Ntoso country namespace or URI registry; these /akn/il/... names were coined in this repository and are not citable outside it.</repo:uriScheme>
+          <repo:prose tier="reading">A verbatim reading of the ruling's pages, made in one pass by a model from the PDF's page images and checked by no person. The reading is the file named in repo:source; its marks (parties, judges, public representatives, lawyers, dates, references to the corpus) and its division into AKN's blocks are the reading's, not the court's.</repo:prose>
+          <repo:date precision="day">the ruling's own date</repo:date>
+          <repo:source path="reference/judgments/2025-01-29_national-labour-court_15589-05-24_strike-pay.pdf" kind="pdf" sha256="459df7da2e29b86307eddd7122fc1c6945450b1039edde895783a81d0122c8b3" />
+          <repo:source path="reference/judgments/2025-01-29_national-labour-court_15589-05-24_strike-pay.md" sha256="764cc023729a2d9713dc6ddbd106d7a9e38a717492700e50a1563efb6c3cdb42" kind="reading" read="one pass from the PDF's page images; no person has checked it" />
+          <repo:source url="https://img.haarets.co.il/bs/00000194-b33e-da2c-a5dd-bf3f99920000/fb/5c/ccab6aa84238acd2a0eec3327893/temppdffile.pdf" read="full" />
+        </repo:provenance>
+        <repo:corpus>
+          <repo:citedBy href="/akn/il/doc/circular/2024-05-23/2023-24-tashpad-09/!main#hc_1" />
+        </repo:corpus>
+      </proprietary>
+    </meta>
+    <header>
+      <p><courtType refersTo="#court">בית הדין הארצי לעבודה</courtType>
+      </p>
+      <p><docNumber>סק"כ 15589-05-24</docNumber>
+      </p>
+      <p>ניתן ביום <docDate date="2025-01-29">29 ינואר 2025</docDate>
+      </p>
+      <p>המבקש <party refersTo="#irgun-hamorim" as="#applicant">ארגון המורים בבתי הספר העל יסודיים ובמכללות</party>
+      </p>
+      <p>-</p>
+      <p>המשיבים</p>
+      <p>1. <party refersTo="#state-israel" as="#respondent">מדינת ישראל - משרד החינוך</party>
+      </p>
+      <p>2. <party refersTo="#state-israel" as="#respondent">מדינת ישראל - הממונה על השכר</party>
+      </p>
+      <p>3. <party refersTo="#local-government" as="#respondent">מרכז השלטון המקומי בישראל ואח'</party>
+      </p>
+      <p>לפני: השופטת <judge refersTo="#p_a8cb930a" as="#judge">סיגל דוידוב-מוטולה</judge>, השופט <judge refersTo="#p_f4029e83" as="#judge">רועי פוליאק</judge>, השופט <judge refersTo="#p_37a31c40" as="#judge">אילן סופר</judge>
+      </p>
+      <p>נציגי ציבור (עובדים) גב' <judge refersTo="#p_b1fe9efa" as="#publicRepresentative">יעל רון</judge>, מר <judge refersTo="#p_3ea9454a" as="#publicRepresentative">ירון לוינזון</judge>,</p>
+      <p>נציגי ציבור (מעסיקים) מר <judge refersTo="#p_a6407241" as="#publicRepresentative">שרגא וייצמן</judge>, מר <judge refersTo="#p_c9760fdf" as="#publicRepresentative">דובי רם</judge>
+      </p>
+      <p>ב"כ המבקש עו"ד <lawyer refersTo="#p_2db095d9" for="#irgun-hamorim" as="#lawyer">סיגל פעיל</lawyer>, עו"ד <lawyer refersTo="#p_07d8f640" for="#irgun-hamorim" as="#lawyer">זוהר גיפס</lawyer>, עו"ד <lawyer refersTo="#p_7972d7ee" for="#irgun-hamorim" as="#lawyer">גיא מזרחי</lawyer>
+      </p>
+      <p>ב"כ המדינה עו"ד <lawyer refersTo="#p_048939e9" for="#state-israel" as="#lawyer">עידית לבוביץ שקד</lawyer>, עו"ד <lawyer refersTo="#p_f3038cff" for="#state-israel" as="#lawyer">תמי דקל</lawyer>
+      </p>
+      <p>ב"כ המשיב 3 עו"ד <lawyer refersTo="#p_13f45d13" for="#local-government" as="#lawyer">מנחם לפידור</lawyer>
+      </p>
+    </header>
+    <judgmentBody>
+      <introduction>
+        <hcontainer eId="hcont_1" name="part">
+          <heading>פסק דין</heading>
+          <paragraph eId="para_1">
+            <num>1.</num>
+            <content>
+              <p>לפנינו בקשת צד בסכסוך קיבוצי כללי שהוגשה על ידי <organization eId="org_1" refersTo="#irgun-hamorim">ארגון המורים בבתי הספר העל-יסודיים ובמכללות</organization> (להלן: <def refersTo="#term_60a200b2">ארגון המורים</def>), במסגרתה עתר לביטול הנחיותיו של <role eId="rol_2" refersTo="#role-memuneh-sachar">הממונה על השכר</role> <organization eId="org_3" refersTo="#mof">במשרד האוצר</organization> מיום 9.4.24 (להלן: <def refersTo="#term_775d5aec">הממונה</def> ו- <def refersTo="#term_b796b0bd">ההנחיות</def> בהתאמה). ההנחיות התייחסו לשני נושאים – האחד, ניכוי מקדמות ששולמו מכוח הסכם קיבוצי שנחתם בין הצדדים ביום 12.9.23; השני, תשלום שכר ראוי בגין תקופה שבה ננקטו עיצומים.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_2">
+            <num>2.</num>
+            <content>
+              <p>לאחר שהתקיים בפנינו הליך הוכחות וסמוך לאחר שהוגשו סיכומי הצדדים, הגיעו הצדדים ביום 23.9.24 <ref href="/akn/il/act/collectiveAgreement/2024-09-23/2024-09-23-oz-latmura-work-week-restructuring/!main">להסכם קיבוצי חדש</ref> שהסדיר בין היתר את נושא המקדמות. משכך, ההליך בעניין זה התייתר. אשר לסוגיית השכר הראוי הודיעו המעסיקים, באמצעות <organization eId="org_4" refersTo="#local-government">מרכז השלטון המקומי</organization>, כי כמחווה של רצון טוב והבעת הערכה לעובדי ההוראה בתקופה ייחודית זו הם אינם עומדים על תשלום שכר ראוי בגין העיצומים שננקטו. עם זאת הממונה הודיע במענה לכך כי הוא עומד על הנחייתו בסוגיה זו וכי המעסיקים מחויבים לקיימה. משכך, עלינו להכריע בסוגיה זו בלבד.</p>
+            </content>
+          </paragraph>
+        </hcontainer>
+      </introduction>
+      <background>
+        <hcontainer eId="hcont_2" name="part">
+          <heading>רקע עובדתי והשתלשלות ההליך</heading>
+          <paragraph eId="para_3">
+            <num>3.</num>
+            <content>
+              <p>בתמצית נציין כי מאז פקיעתו של ההסכם הקיבוצי הקודם ביום 28.2.22 התנהל בין <organization eId="org_5" refersTo="#irgun-hamorim">ארגון המורים</organization> לבין <organization eId="org_6" refersTo="#local-government">מרכז השלטון המקומי</organization> בליווי הממונה משא-ומתן לקראת חתימת הסכם קיבוצי חדש, אשר במסגרתו ננקטו צעדים ארגוניים שונים. ביום 31.8.23 הודיעו הצדדים כי הגיעו להסכמות עקרוניות שאפשרו את פתיחת שנת הלימודים וביום 12.9.23 נחתם ביניהם הסכם קיבוצי שהוא הסכם ביניים, אך סמוך לאחר מכן הסתבר כי קיימות עדיין מחלוקות, לרבות ביחס לשאלה מה הוסכם ביום 31.8.23. משכך המשיכו הצדדים בניהול משא-ומתן.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_4">
+            <num>4.</num>
+            <content>
+              <p>ביום 7.3.24, ובעקבות הגעת המשא-ומתן למבוי סתום, החליט <organization eId="org_7" refersTo="#irgun-hamorim">ארגון המורים</organization> לחדש את המאבק הארגוני. בשלב ראשון הודיע כי החל מיום 10.3.24 לא יימסרו ציונים, אם כי עובדי ההוראה יקיימו מבחנים וימסרו לתלמידים הערכה מילולית על מצבם; החל מיום 17.3.24 נמסר כי לא יקוימו פעילויות לאחר השעה 15:30 (תום יום הלימודים); וביום 30.4.24 התווספה לכך הנחיה לאי קיום פעילויות מחוץ לבית הספר וכן לאי קיום טקסים. בהמשך לכך צומצם היקף העיצומים, לרבות מתן אפשרות להעברת ציונים מספריים לתלמידים; מתן אפשרות לקיום מסיבות וטקסי סיום של כיתות י"ב; ועוד.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_5">
+            <num>5.</num>
+            <content>
+              <p>ביום 9.4.24 הורה הממונה, בהנחיה שהופנתה <organization eId="org_8" refersTo="#local-government">למרכז השלטון המקומי</organization> <organization eId="org_9" refersTo="#moe">ולמשרד החינוך</organization>, "לשלם לעובדי ההוראה, אשר נקטו בעיצומים כאמור... שכר ראוי בגין אותם ימים בהם נקטו בעיצומים, כאשר אופן חישוב השכר הראוי שישולם לעובד ההוראה בגין עבודתו ייקבע בצורה שבה לכל פעולה שלא מבוצעת, כפי שיפורט להלן, הוגדר ערך כלכלי מסוים אותו יש להפחית מהשכר שהיה משולם לעובדי ההוראה לו ביצע את מלוא היקף העבודה הנדרשת ממנו...".</p>
+              <p>בהמשך לכך פורטה רשימת הפעולות לגביהן בוצעו העיצומים ולצד כל אחת מהן שיעור ההפחה בגינה, וכדוגמה – הפחתת 5% מהשכר (המהווה בסיס לחישוב ערך שעה) בגין כל כיתה אשר לא דווח בגין תלמידיה ציון המגן; הפחתת 3% מהשכר בגין כל כיתה אשר לא דווח בגין תלמידיה הציון בבחינת המתכונת; הפחתת 2.5% מהשכר בגין כל טיול שאליו עובד ההוראה אמור היה לצאת ולא יצא עקב העיצומים; הפחתת 2.5% מהשכר בגין כל אסיפת הורים שלא קוימה עבור כיתה מסוימת; וכיו"ב. כן נקבעה תקרה מירבית של הפחתה, בשיעור 15% מהשכר עבור כל חודש אשר בוצעו בו עיצומים. הממונה הורה למעסיקים לבצע את ההפחתה החל ממשכורת חודש מאי 2024, ולכל המאוחר במשכורת חודש יוני 2024. על כך הוגשה בקשת הצד שבפנינו, ביום 7.5.24.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_6">
+            <num>6.</num>
+            <content>
+              <p>בהחלטה מיום <date date="2024-05-23">23.5.24</date> (להלן: <def refersTo="#term_bcfc1d01">ההחלטה</def>) שניתנה לאחר דיון ראשון בהליך, ניתן על ידי בית דין זה צו מניעה זמני ביחס לאותו חלק בהנחיות שהגדיר מהו שכר ראוי והורה על הפחתת שכר בהתאם לכך בגין עיצומים שבוצעו עד לחודש מאי 2024 (ביחס לתקופה שלאחר מכן אמורה הייתה להינתן על ידי הממונה הנחיה משלימה, אך לא פורסמה כזו עד היום). הטעם למתן הצו היה כי על פני הדברים לא יושמו במלואן ההנחיות המפורטות בחוזר שהוציא הממונה ביום 18.6.19 (להלן: <def refersTo="#term_907c1aa7">החוזר</def>), ונועדו להבנות כללים לתשלום שכר ראוי בגין שביתה חלקית (וזאת מבלי להידרש למשמעויותיו המלאות של החוזר ומעמדו). כך, ולמשל, פורט בהחלטה כי בהתאם לסעיף 15 לחוזר אמורה קביעת השכר הראוי להיעשות על ידי המעסיקים בתיאום עם הממונה, בעוד שבענייננו אין למעשה מחלוקת כי הקביעה לא נעשתה על ידי המעסיקים אלא על ידי הממונה (ולפי הנטען על ידי המדינה, לאחר התייעצות עם <organization eId="org_10" refersTo="#moe">משרד החינוך</organization>). גם חובת יידוע העובדים מראש כי בכוונת המעסיק לשלם להם שכר ראוי, כפי שבאה לידי ביטוי בסעיף 16.1 לחוזר ומבלי להביע עמדה על כל חלקי הסעיף, לכאורה לא יושמה בהתאם לאמור בהחלטה.</p>
+              <p>בהתחשב במסקנה זו, לא ניתנה התייחסות במסגרת ההחלטה לטענות נוספות שהעלה <organization eId="org_11" refersTo="#irgun-hamorim">ארגון המורים</organization> ונקבע כי הן ראויות לבחינה, וביניהן מידתיות וסבירות שיעורי ההפחתה שנקבעו; האפשרות לבצע הפחתת שכר רטרואקטיבית על שכר שכבר שולם במלואו תוך הגדרתו בדיעבד כמקדמה; וכן העדר הידברות כלשהי – ולכל הפחות יידוע – מול <organization eId="org_12" refersTo="#irgun-hamorim">ארגון המורים</organization> טרם גיבוש ההחלטה על שיעורי ההפחתה. בד בבד הובהר בהחלטה כי יש קושי לקבל את טענת <organization eId="org_13" refersTo="#irgun-hamorim">ארגון המורים</organization>, שלפיה מעסיקים אינם רשאים לשלם שכר ראוי כפי שייקבע על ידם בגין עבודה חלקית המבוצעת במסגרת עיצומים, אלא מחויבים לפנות לבית הדין לצורך כך. הובהר כי לכאורה בהתאם לפסיקה, בידי המעסיק הברירה אם לפנות לבית הדין אם לאו, וזאת גם כאשר מדובר בשביתה שאינה "בלתי מוגנת" כהגדרתה ב<ref href="https://he.wikisource.org/wiki/חוק_יישוב_סכסוכי_עבודה">חוק יישוב סכסוכי עבודה</ref>, התשי"ז-1957. זאת, מבלי לפגוע בזכותם של ארגון העובדים והעובדים לפנות לבית הדין על מנת שיפעיל ביקורת שיפוטית על החלטה כזו, לרבות מתן סעד זמני במידת הצורך (<inline name="caseCitation">עס"ק (ארצי) 4849-07-20</inline> <organization eId="org_14" refersTo="#histadrut">הסתדרות העובדים הכללית החדשה</organization> - <organization eId="org_15" refersTo="#state-israel">מדינת ישראל</organization> (30.8.21), להלן: עניין רשות האכיפה).</p>
+            </content>
+          </paragraph>
+        </hcontainer>
+      </background>
+      <motivation>
+        <hcontainer eId="hcont_3" name="part">
+          <heading>דיון והכרעה</heading>
+          <paragraph eId="para_7">
+            <num>7.</num>
+            <content>
+              <p>לאחר שעיינו בכל חומר התיק לרבות העדויות שנשמעו בפנינו, ושקלנו את טענות הצדדים כפי שהובאו בפנינו בכתב ובעל פה, הגענו לכלל מסקנה כי דין בקשת הצד להתקבל וכי אין מנוס מביטולה של ההנחיה (באותו חלק הנתון כעת להכרעתנו). להלן יפורטו נימוקינו.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_8">
+            <num>8.</num>
+            <content>
+              <p>ראשית יש להבהיר את הברור מאליו – ככלל, שעה שעובדים נוקטים עיצומים, מושעה חוזה העבודה ובמקומו "נכרת חוזה חדש המתייחס לעבודה במתכונתה החדשה (המצומצמת)" (<inline name="caseCitation">עס"ק (ארצי) 55074-08-16</inline> <organization eId="org_16" refersTo="#histadrut">הסתדרות העובדים הכללית החדשה</organization> - חברת נמל אשדוד בע"מ (27.8.17), להלן: עניין נמל אשדוד, בפסקה 66; עתירה לבג"ץ נדחתה: <inline name="caseCitation">בג"ץ 10226/17</inline> מיום 10.7.18)). משכך, ובהעדר הסכמה באשר לשיעור השכר שישולם בעד העבודה במתכונתה המצומצמת, זכאותם של העובדים היא לשכר ראוי ולא לשכר ההסכמי המלא. בהקשר זה הודגש כי "השכר הראוי אינו בהכרח אותו שכר שהמעסיק מסכים (חד צדדית) לשלם בעד העבודה החלקית" (שם), אלא שכר ראוי שיש לקבעו בהתאם לכלל נסיבות העניין. אשר לדרך קביעת השכר הראוי במקרה של עיצומים (שהם למעשה שביתה חלקית) נקבע בהלכה הפסוקה כך:<embeddedStructure eId="quote_1">
+                  <p>"במקרה של שביתה חלקית, השכר ההסכמי הוא מטבע הדברים נקודת מוצא להתייחסות בעת קביעת השכר הראוי. השכר הראוי צריך להיקבע כך שלא יהא הצד האחד מתעשר על חשבון הצד האחר, שלא כדין. נדגים את הדברים בצורה מספרית: בהינתן כי העבודה הרגילה מזכה בשכר הסכמי בשווי 100, הרי שעבודה חלקית, ששוויה ביחס לעבודה הרגילה הוא 70%, צריכה לזכות, כנקודת מוצא, בשכר ראוי בשווי 70 – לא יותר ולא פחות. ויודגש, כפי שאין לפסוק לעובדים הנוקטים עיצומים שכר ראוי העולה על שווי עבודתם החלקית, כך אין לפסוק להם שכר נמוך משווי עבודתם. קביעת השכר הראוי אינה "פרס" או "עונש". היא משקפת אמת מידה אובייקטיבית לתמורה בעד עבודה שלגביה לא הוסכמה התמורה. המשוואה הנ"ל משקפת את עקרון ההגינות ותום הלב בקיום הסכם העבודה. אנו ערים לכך שהצבת הערכים במשוואה הנ"ל אינה פשוטה ואינה, בלשון המעטה, בבחינת מדע מדויק. יתרה מזאת, היא צריכה להיקבע בכל מקרה ומקרה לפי מהותם והגיונם של הרכיבים השונים המשמשים בסיס לשכר ההסכמי" (עניין נמל אשדוד, פסקה 68; כן ראו בקשר לכך בעניין רשות האכיפה, פסקאות 27-29).</p>
+                </embeddedStructure>
+              </p>
+              <p>עוד הודגש כי הנטל להוכיח את שיעור השכר הראוי מוטל על המעסיק (עניין נמל אשדוד, פסקה 81, וכן ס"ק (ארצי) 1012/04 <organization eId="org_17" refersTo="#irgun-hamorim">ארגון המורים בבתי הספר העל-יסודיים ובמכללות</organization> - <organization eId="org_18" refersTo="#state-israel">מדינת ישראל</organization> (7.6.04), פסקה 4(ב)); כי יש להימנע ממצב בו בקביעת שיעור השכר הראוי נכלל יסוד ענישתי (עניין רשות האכיפה, פסקה 47); וכי "ההכרעה בשאלת שיעור השכר הראוי אינה מסורה לידי המדינה או לידי המעסיק... לכן אין להשקיף על החלטת המעסיק כעל החלטה המסורה לפררוגטיבה שלו או כעל החלטה הנתונה לביקורת מינהלית... שאלת השכר הראוי היא שאלה חוזית - כיצד יש להשלים את החוזה החדש שנוצר בין הצדדים..." (עניין רשות האכיפה, פסקה 48).</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_9">
+            <num>9.</num>
+            <content>
+              <p>במקרה שלפנינו, על אף שזו אמורה הייתה להיות חזית הדיון, לא מצאנו בראיות שהובאו מטעם המדינה הסבר מנומק ומבוסס ביחס לדרך בה קבע הממונה את השכר הראוי אותו הנחה את המעסיקים לשלם לעובדי ההוראה. המדינה אמנם טענה כי "הערך הכלכלי של כל פעולה נקבע בהתאם למשמעותה הפדגוגית והערכת חלקה מתוך היקף עבודתו המלאה של עובד ההוראה, בתרגום לערכה הכלכלי מתוך 100% שכר", אך לא די לטעון זאת בעלמא. דרך אפשרית להוכחת השכר הראוי היא השוואה בין כלל המטלות שנדרש עובד ההוראה לבצע בחודש נתון ובגינן משולם לו שכר, לבין המטלות החלקיות שבוצעו על ידו במסגרת העיצומים, על מנת שניתן יהא להשתכנע שההפחתות שנקבעו על ידי הממונה במסגרת ההנחיות אכן מובילות לשכר ראוי. ייתכנו דרכים נוספות בהן ניתן להוכיח זאת, וניתן להניח כי יכללו הסבר על מבנה השכר של עובדי ההוראה ודרכים מוצעות כדי לגזור ממנו באופן סביר את ערכן של המטלות שלא בוצעו. דבר מכל זה לא נעשה במסגרת הראיות שהוצגו בפנינו.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_10">
+            <num>10.</num>
+            <content>
+              <p>המדינה לא הגישה חוות דעת מומחה אלא זימנה כעדים מטעמה את מר אוהד אלקבץ, סגן בכיר לממונה, שלא פירט באופן מספק כיצד נקבעו שיעורי ההפחתות, והסתפק באמירה כוללנית לפיה "במסגרת ההנחיה הוגדר השווי הכלכלי של אי ביצוע פעולות שונות ביחס לשכר שהיה משולם לעובדי ההוראה לו ביצעו את מלוא היקף העבודה הנדרשת מהם" (סעיף 15 לתצהירו המשלים ובאופן דומה בסעיף 42 לאותו תצהיר, מבלי שמצאנו גם בתצהירו הראשון או בחקירתו הנגדית פירוט מספק על אף שנשאל על כך והתאפשר לו לתת הסבר); את מר דויד גל, מנהל אגף הבחינות <organization eId="org_19" refersTo="#moe">במשרד החינוך</organization>, שתמך באופן כללי בחשיבות הפדגוגית של מתן ציונים אך באופן שאינו מאפשר לגזור מכך שכר ראוי, ואף אישר בחקירתו הנגדית כי "אין לי שום עמדה מקצועית בכמה צריך לנכות" וכי אף "זו היתה השיחה בתוך הדיונים במשרד"; ואת מר גור רוזנבלט, סמנכ"ל ומנהל מינהל חברה ונוער <organization eId="org_20" refersTo="#moe">במשרד החינוך</organization>, שתמך באופן כללי בהיותם של טיולים חלק מעבודת עובד ההוראה, אך בלא שניתן ללמוד מכך כיצד הגיע הממונה לשיעורים שנקבעו על ידו ותוך שאישר בהגינותו כי "זה לא תחום המומחיות שלי" וכי בפועל לא מנוכה שכר מעובד הוראה שמטעמיו אינו יוצא לטיולים. העדה מטעם <organization eId="org_21" refersTo="#local-government">מרכז השלטון המקומי</organization> אף היא לא התייחסה כלל לסבירות השכר הראוי, ולא יכלה לתמוך בשיעור שנקבע.</p>
+              <p>המדינה לא עשתה אם כך כל מאמץ להראות ולהוכיח כי ההפחתות שנקבעו על ידי הממונה אינן שרירותיות ואין בהן יסוד ענישתי, אלא אכן מובילות לשכר ראוי בגין העבודה שנעשתה הלכה למעשה על ידי עובדי ההוראה.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_11">
+            <num>11.</num>
+            <content>
+              <p>כך, וכדוגמה, לא הובאה כל ראיה או ראשית ראיה המאפשרת לקבוע כי אי העברת דיווח על ציוני מבחן המגן ביחס לתלמידי כיתה אחת (כאשר חלק גדול מעובדי ההוראה מלמדים מספר כיתות) מצדיק לשלם לאותו עובד הוראה שכר בשיעור 95% בלבד משכרו, הגם שביצע את כל שאר מטלותיו באותו חודש לא רק בהיבטים הפדגוגיים הכלליים אלא גם ספציפית ביחס להעברת המבחן, בדיקתו והעברת הערכות לתלמידים לגביו (ונוסיף מעבר לצורך: על אף שהשלים בדיעבד לאחר תום העיצומים את הדיווח על הציונים, מבלי שניתנה הנחיה משלימה בקשר לכך). לא הובאה כל ראיה או ראשית ראיה המאפשרת לקבוע כי אי יציאה לפעילות לאחר שעות הלימודים ביחס לכיתה אחת, כאשר ממילא מדובר בעבודה נוספת שאינה חובה ומזכה בתמורה נפרדת, מצדיקה לשלם לאותו עובד הוראה שכר בשיעור 97.5% בלבד משכרו (בד בבד להפחתות נוספות בגין כיתות נוספות ופעולות נוספות), ובאופן דומה לגבי שאר ההפחתות שנקבעו על ידי הממונה בהנחייתו כמו גם התקרה שנקבעה. מקובל עלינו כי ערכה הפדגוגי והכלכלי של פעולה אינו נמדד אך ורק בהתאם למשך הזמן הנדרש לביצועה, אך עדיין נדרש שהממונה יצביע על אמות מידה אובייקטיביות כלשהן - שהן רלוונטיות לדרך קביעתו של שכר - עליהן ביסס את הערכתו הסובייקטיבית, ולא די באמירה כללית כי הפעיל את מיטב שיפוטו המקצועי. לא שוכנענו לפיכך כי הממונה עמד בנטל להראות, כי השכר שנקבע על ידו הוא אכן השכר הראוי בהתחשב במטלות המצומצמות מאוד שלא קוימו על ידי עובדי ההוראה במסגרת העיצומים.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_12">
+            <num>12.</num>
+            <content>
+              <p>נוסיף כי התלבטנו אם ראוי במקרה מעין זה למנות מומחה על ידי בית הדין. בסופו של דבר, בהתחשב גם בכך שהמחלוקת צומצמה מאוד לאור הגעת הצדדים <ref href="/akn/il/act/collectiveAgreement/2024-09-23/2024-09-23-oz-latmura-work-week-restructuring/!main">להסכם קיבוצי בספטמבר 2024</ref> (וגם בהתחשב באי פרסומה של הנחיית המשך ביחס לתקופה שלאחר מאי 2024), ולאור הקביעה החד-משמעית בהלכה הפסוקה לפיה הנטל להוכחת השכר הראוי מוטל על המעסיק (כאשר במקרה זה המעסיק אף כלל לא היה מעורב בקביעת השכר הראוי, שנעשה על ידי הממונה), הגענו למסקנה כי בנסיבות המקרה לא מוצדק למנות מומחה כאמור.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="para_13">
+            <num>13.</num>
+            <content>
+              <p>נוכח מסקנתנו כי הממונה לא הצליח להראות מדוע השכר שנקבע על ידו הוא אכן שכר ראוי, גם אין צורך שנדון בשאר הסוגיות שהועלו על ידי הצדדים, ובעצם העדר ההתייחסות אליהן אין כדי ללמד שאין ממש בטענות נוספות שהועלו כנגד ההנחיות בדרך בה ניתנו.</p>
+              <p>נעיר עם זאת כי לא נעלם מעינינו הקושי בכימות מדויק של שכר ראוי בסוג מסוים של עיצומים במסגרתו היקף העבודה שלא מבוצע הוא מצומצם מאוד, או כזה הפוגע בדרישות כלליות של העבודה שלא נלווית אליה בהכרח היעדרות משעות העבודה הרגילות. אחת האפשרויות בקשר לכך - שאיננו מביעים עמדה לגביה בשלב זה - היא קביעת מינימום מסוים שיופחת מהשכר במקרה של עיצומים שקשה להצמיד אליהם תג מחיר מדויק, מתוך הנחה שגם אם הכימות קשה – עדיין יש לקבוע כי השכר שהיו הצדדים מסכמים עליו לו ידעו שהעובד לא יבצע את אותן מטלות, לא יהא השכר החוזי המלא (ראו והשוו למשפט המשווה שפורט אצל דורון יפת, דין וסדר בתשלום שכר ראוי בשביתות חלקיות, עבודה חברה ומשפט ט' 287 (2020)). במקרה זה לא הועלתה טענה בקשר לכך מצד המדינה, ובהתאם תושאר האפשרות לכך ב"צריך עיון".</p>
+            </content>
+          </paragraph>
+        </hcontainer>
+      </motivation>
+      <decision>
+        <paragraph eId="para_14">
+          <num>14.</num>
+          <content>
+            <p>סוף דבר – בקשת הצד מתקבלת ואנו קובעים כי צו המניעה הזמני שניתן ביום <date date="2024-05-23">23.5.24</date> יהפוך לצו קבוע. משמעות הדברים היא כי אין ליישם את ההנחיה המתייחסת לתשלום שכר ראוי לעובדי ההוראה בגין העיצומים שבוצעו על ידם עד סוף חודש מאי 2024.</p>
+            <p>כמקובל בסכסוכים קיבוציים, אין צו להוצאות.</p>
+          </content>
+        </paragraph>
+      </decision>
+    </judgmentBody>
+    <conclusions>
+      <p>ניתן היום, <docDate date="2025-01-29">כ"ט טבת תשפ"ה (29 ינואר 2025)</docDate>, בהעדר הצדדים וישלח אליהם.</p>
+      <p><signature eId="signature_1"><person refersTo="#p_a8cb930a" as="#judge">סיגל דוידוב-מוטולה</person>, <role refersTo="#judge">שופטת, אב"ד</role></signature>
+      </p>
+      <p><signature eId="signature_2"><person refersTo="#p_f4029e83" as="#judge">רועי פוליאק</person>, <role refersTo="#judge">שופט</role></signature>
+      </p>
+      <p><signature eId="signature_3"><person refersTo="#p_37a31c40" as="#judge">אילן סופר</person>, <role refersTo="#judge">שופט</role></signature>
+      </p>
+      <p><signature eId="signature_4">גברת <person refersTo="#p_b1fe9efa" as="#publicRepresentative">יעל רון</person>, <role refersTo="#publicRepresentative">נציגת ציבור (עובדים)</role></signature>
+      </p>
+      <p><signature eId="signature_5">מר <person refersTo="#p_a6407241" as="#publicRepresentative">שרגא ויצמן</person>, <role refersTo="#publicRepresentative">נציג ציבור (מעסיקים)</role></signature>
+      </p>
+      <p><signature eId="signature_6">מר <person refersTo="#p_3ea9454a" as="#publicRepresentative">ירון לוינזון</person>, <role refersTo="#publicRepresentative">נציג ציבור (עובדים)</role></signature>
+      </p>
+      <p><signature eId="signature_7">מר <person refersTo="#p_c9760fdf" as="#publicRepresentative">דובי רם</person>, <role refersTo="#publicRepresentative">נציג ציבור (מעסיקים)</role></signature>
+      </p>
+    </conclusions>
+  </judgment>
+</akomaNtoso>
