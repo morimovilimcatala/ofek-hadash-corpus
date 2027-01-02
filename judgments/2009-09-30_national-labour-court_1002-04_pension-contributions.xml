@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+  <judgment name="judgment" contains="originalVersion">
+    <meta>
+      <identification source="#repo-generator">
+        <FRBRWork>
+          <FRBRthis value="/akn/il/judgment/nlc/2009-09-30/national-labour-court-1002-04-pension-contributions/!main" />
+          <FRBRuri value="/akn/il/judgment/nlc/2009-09-30/national-labour-court-1002-04-pension-contributions" />
+          <FRBRdate date="2009-09-30" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRcountry value="il" />
+          <FRBRsubtype value="judgment" />
+          <FRBRnumber value="סק&quot;כ 1002/04" />
+          <FRBRname value="ארגון המורים נ' מרכז השלטון המקומי ואח' – הפרשות לקרנות פנסיה" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/il/judgment/nlc/2009-09-30/national-labour-court-1002-04-pension-contributions/heb@/!main" />
+          <FRBRuri value="/akn/il/judgment/nlc/2009-09-30/national-labour-court-1002-04-pension-contributions/heb@" />
+          <FRBRdate date="2009-09-30" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRlanguage language="heb" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/il/judgment/nlc/2009-09-30/national-labour-court-1002-04-pension-contributions/heb@/!main.xml" />
+          <FRBRuri value="/akn/il/judgment/nlc/2009-09-30/national-labour-court-1002-04-pension-contributions/heb@/!main.xml" />
+          <FRBRdate date="2026-08-27" name="generation" />
+          <FRBRauthor href="#repo-generator" as="#editor" />
+          <FRBRformat value="xml" />
+        </FRBRManifestation>
+      </identification>
+      <lifecycle source="#repo-generator">
+        <eventRef eId="e_judgment" date="2009-09-30" source="#repo-generator" type="generation" />
+      </lifecycle>
+      <references source="#repo-generator">
+        <TLCOrganization eId="repo-generator" href="/ontology/organization/repo/akn-corpus" showAs="tools/akn_corpus.py" />
+        <TLCOrganization eId="court" href="/ontology/organization/il/national-labour-court" showAs="בית הדין הארצי לעבודה" />
+        <TLCOrganization eId="irgun-hamorim" href="/ontology/organization/il/irgun-hamorim" showAs="ארגון המורים" />
+        <TLCOrganization eId="local-government" href="/ontology/organization/il/local-government-centre" showAs="מרכז השלטון המקומי" />
+        <TLCOrganization eId="state-israel" href="/ontology/organization/il/state" showAs="מדינת ישראל" />
+        <TLCOrganization eId="mivtachim-institute" href="/ontology/organization/il/mivtachim-social-insurance-institute" showAs="מבטחים מוסד לביטוח סוציאלי של העובדים בע&quot;מ" />
+        <TLCOrganization eId="mivtachim-funds" href="/ontology/organization/il/mivtachim-pension-funds" showAs="מבטחים קרנות פנסיה בע&quot;מ" />
+        <TLCRole eId="applicant" href="/ontology/role/applicant" showAs="המבקש" />
+        <TLCRole eId="respondent" href="/ontology/role/respondent" showAs="המשיב" />
+        <TLCRole eId="author" href="/ontology/role/author" showAs="מחבר" />
+        <TLCRole eId="editor" href="/ontology/role/editor" showAs="עורך" />
+      </references>
+      <proprietary source="#repo-generator" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+        <repo:provenance>
+          <repo:uriScheme>REPO-LOCAL CONVENTION. Israel has no official Akoma Ntoso country namespace or URI registry; these /akn/il/... names were coined in this repository and are not citable outside it.</repo:uriScheme>
+          <repo:prose tier="none" reason="not-held">The ruling's text is not held. The document is its identity — court, case number, date, parties — and the sources it was read from; repo:source names each and what was read there.</repo:prose>
+          <repo:date precision="day">the ruling's own date</repo:date>
+          <repo:source url="https://www.psakdin.co.il/search/result.asp?filename=ver_dzms" read="opening" />
+        </repo:provenance>
+        <repo:corpus>
+          <repo:citedBy href="/akn/il/doc/circular/2009-11-22/2009-10-tasha-01/!main#preamble" />
+          <repo:citedBy href="/akn/il/doc/circular/2009-11-22/2009-10-tasha-01/!main#art_2" />
+          <repo:citedBy href="/akn/il/doc/circular/2010-10-31/2010-11-tashaa-01/!main#art_1" />
+        </repo:corpus>
+      </proprietary>
+    </meta>
+    <header repo:from="grammar/judgments.toml">
+      <p><courtType refersTo="#court">בית הדין הארצי לעבודה</courtType>
+      </p>
+      <p><docNumber>סק"כ 1002/04</docNumber>
+      </p>
+      <p><docDate date="2009-09-30">30.9.2009</docDate>
+      </p>
+      <p><party refersTo="#irgun-hamorim" as="#applicant">ארגון המורים בבתי הספר העל-יסודיים, בסמינרים ובמכללות</party>
+      </p>
+      <p><party refersTo="#local-government" as="#respondent">מרכז השלטון המקומי</party>
+      </p>
+      <p><party refersTo="#state-israel" as="#respondent">מדינת ישראל – משרד האוצר</party>
+      </p>
+      <p><party refersTo="#mivtachim-institute" as="#respondent">מבטחים מוסד לביטוח סוציאלי של העובדים בע"מ (בניהול מיוחד)</party>
+      </p>
+      <p><party refersTo="#mivtachim-funds" as="#respondent">מבטחים קרנות פנסיה בע"מ</party>
+      </p>
+    </header>
+    <judgmentBody>
+      <introduction>
+        <hcontainer eId="hc_1" name="text" repo:empty="true" />
+      </introduction>
+    </judgmentBody>
+  </judgment>
+</akomaNtoso>

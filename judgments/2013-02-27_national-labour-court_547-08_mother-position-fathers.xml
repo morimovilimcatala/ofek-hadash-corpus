@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+  <judgment name="judgment" contains="originalVersion">
+    <meta>
+      <identification source="#repo-generator">
+        <FRBRWork>
+          <FRBRthis value="/akn/il/judgment/nlc/2013-02-27/national-labour-court-547-08-mother-position-fathers/!main" />
+          <FRBRuri value="/akn/il/judgment/nlc/2013-02-27/national-labour-court-547-08-mother-position-fathers" />
+          <FRBRdate date="2013-02-27" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRcountry value="il" />
+          <FRBRsubtype value="judgment" />
+          <FRBRnumber value="ע&quot;ע 547/08" />
+          <FRBRname value="מדינת ישראל – משרד החינוך נ' שלמה לוי ואח' – משרת אם לאבות" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/il/judgment/nlc/2013-02-27/national-labour-court-547-08-mother-position-fathers/heb@/!main" />
+          <FRBRuri value="/akn/il/judgment/nlc/2013-02-27/national-labour-court-547-08-mother-position-fathers/heb@" />
+          <FRBRdate date="2013-02-27" name="judgment" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRlanguage language="heb" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/il/judgment/nlc/2013-02-27/national-labour-court-547-08-mother-position-fathers/heb@/!main.xml" />
+          <FRBRuri value="/akn/il/judgment/nlc/2013-02-27/national-labour-court-547-08-mother-position-fathers/heb@/!main.xml" />
+          <FRBRdate date="2026-08-27" name="generation" />
+          <FRBRauthor href="#repo-generator" as="#editor" />
+          <FRBRformat value="xml" />
+        </FRBRManifestation>
+      </identification>
+      <lifecycle source="#repo-generator">
+        <eventRef eId="e_judgment" date="2013-02-27" source="#repo-generator" type="generation" />
+      </lifecycle>
+      <references source="#repo-generator">
+        <TLCOrganization eId="repo-generator" href="/ontology/organization/repo/akn-corpus" showAs="tools/akn_corpus.py" />
+        <TLCOrganization eId="court" href="/ontology/organization/il/national-labour-court" showAs="בית הדין הארצי לעבודה" />
+        <TLCOrganization eId="state-israel" href="/ontology/organization/il/state" showAs="מדינת ישראל" />
+        <TLCOrganization eId="party_2" href="/ontology/party/2013-02-27_national-labour-court_547-08_mother-position-fathers/2" showAs="שלמה לוי ואח'" />
+        <TLCRole eId="appellant" href="/ontology/role/appellant" showAs="המערער" />
+        <TLCRole eId="respondent" href="/ontology/role/respondent" showAs="המשיב" />
+        <TLCRole eId="author" href="/ontology/role/author" showAs="מחבר" />
+        <TLCRole eId="editor" href="/ontology/role/editor" showAs="עורך" />
+      </references>
+      <proprietary source="#repo-generator" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+        <repo:provenance>
+          <repo:uriScheme>REPO-LOCAL CONVENTION. Israel has no official Akoma Ntoso country namespace or URI registry; these /akn/il/... names were coined in this repository and are not citable outside it.</repo:uriScheme>
+          <repo:prose tier="none" reason="not-held">The ruling's text is not held. The document is its identity — court, case number, date, parties — and the sources it was read from; repo:source names each and what was read there.</repo:prose>
+          <repo:date precision="day">the ruling's own date; the date circular תשע"ה/1 and one report give; another report gives 27.3.2013</repo:date>
+          <repo:source url="https://www.bizportal.co.il/general/news/article/373858" read="report" />
+        </repo:provenance>
+        <repo:corpus>
+          <repo:citedBy href="/akn/il/doc/circular/2015-03-11/2014-15-tashae-01/!main#preamble" />
+        </repo:corpus>
+      </proprietary>
+    </meta>
+    <header repo:from="grammar/judgments.toml">
+      <p><courtType refersTo="#court">בית הדין הארצי לעבודה</courtType>
+      </p>
+      <p><docNumber>ע"ע 547/08</docNumber>
+      </p>
+      <p><docNumber>ע"ע 293-09</docNumber>
+      </p>
+      <p><docNumber>ע"ע 488-09</docNumber>
+      </p>
+      <p><docDate date="2013-02-27">27.2.2013</docDate>
+      </p>
+      <p><party refersTo="#state-israel" as="#appellant">מדינת ישראל – משרד החינוך</party>
+      </p>
+      <p><party refersTo="#party_2" as="#respondent">שלמה לוי ואח'</party>
+      </p>
+    </header>
+    <judgmentBody>
+      <introduction>
+        <hcontainer eId="hc_1" name="text" repo:empty="true" />
+      </introduction>
+    </judgmentBody>
+  </judgment>
+</akomaNtoso>

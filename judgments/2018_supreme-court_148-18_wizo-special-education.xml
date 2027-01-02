@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+  <judgment name="judgment" contains="originalVersion">
+    <meta>
+      <identification source="#repo-generator">
+        <FRBRWork>
+          <FRBRthis value="/akn/il/judgment/supreme/2018-01-01/supreme-court-148-18-wizo-special-education/!main" />
+          <FRBRuri value="/akn/il/judgment/supreme/2018-01-01/supreme-court-148-18-wizo-special-education" />
+          <FRBRdate date="2018-01-01" name="filedYear" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRcountry value="il" />
+          <FRBRsubtype value="judgment" />
+          <FRBRnumber value="בג&quot;ץ 148/18" />
+          <FRBRname value="ויצ&quot;ו נ' משרד החינוך – משאבי הוראה בחינוך המיוחד המוכר שאינו רשמי" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/il/judgment/supreme/2018-01-01/supreme-court-148-18-wizo-special-education/heb@/!main" />
+          <FRBRuri value="/akn/il/judgment/supreme/2018-01-01/supreme-court-148-18-wizo-special-education/heb@" />
+          <FRBRdate date="2018-01-01" name="filedYear" />
+          <FRBRauthor href="#court" as="#author" />
+          <FRBRlanguage language="heb" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/il/judgment/supreme/2018-01-01/supreme-court-148-18-wizo-special-education/heb@/!main.xml" />
+          <FRBRuri value="/akn/il/judgment/supreme/2018-01-01/supreme-court-148-18-wizo-special-education/heb@/!main.xml" />
+          <FRBRdate date="2026-08-27" name="generation" />
+          <FRBRauthor href="#repo-generator" as="#editor" />
+          <FRBRformat value="xml" />
+        </FRBRManifestation>
+      </identification>
+      <lifecycle source="#repo-generator">
+        <eventRef eId="e_filedYear" date="2018-01-01" source="#repo-generator" type="generation" />
+      </lifecycle>
+      <references source="#repo-generator">
+        <TLCOrganization eId="repo-generator" href="/ontology/organization/repo/akn-corpus" showAs="tools/akn_corpus.py" />
+        <TLCOrganization eId="court" href="/ontology/organization/il/supreme-court" showAs="בית המשפט העליון" />
+        <TLCOrganization eId="wizo" href="/ontology/organization/il/wizo" showAs="ויצ&quot;ו" />
+        <TLCOrganization eId="moe" href="/ontology/organization/il/education-ministry" showAs="משרד החינוך" />
+        <TLCRole eId="petitioner" href="/ontology/role/petitioner" showAs="העותר" />
+        <TLCRole eId="respondent" href="/ontology/role/respondent" showAs="המשיב" />
+        <TLCRole eId="author" href="/ontology/role/author" showAs="מחבר" />
+        <TLCRole eId="editor" href="/ontology/role/editor" showAs="עורך" />
+      </references>
+      <proprietary source="#repo-generator" xmlns:repo="https://github.com/ofek-hadash-checker/ns/akn-provenance/1.0">
+        <repo:provenance>
+          <repo:uriScheme>REPO-LOCAL CONVENTION. Israel has no official Akoma Ntoso country namespace or URI registry; these /akn/il/... names were coined in this repository and are not citable outside it.</repo:uriScheme>
+          <repo:prose tier="none" reason="not-held">The ruling's text is not held. The document is its identity — court, case number, date, parties — and the sources it was read from; repo:source names each and what was read there.</repo:prose>
+          <repo:date precision="year">the year the case number says the case was opened; no ruling's date is held</repo:date>
+        </repo:provenance>
+        <repo:corpus>
+          <repo:citedBy href="/akn/il/doc/circular/2019-07-30/2019-20-tashaf-01/!main#art_1" />
+          <repo:citedBy href="/akn/il/doc/circular/2020-07-26/2020-21-tashpa-01/!main#art_1" />
+          <repo:citedBy href="/akn/il/doc/circular/2021-08-17/2021-22-tashpab-02/!main#art_1" />
+          <repo:citedBy href="/akn/il/doc/circular/2022-08-17/2022-23-tashpag-02/!main#art_1" />
+          <repo:citedBy href="/akn/il/doc/circular/2023-08-16/2023-24-tashpad-02/!main#art_1" />
+          <repo:citedBy href="/akn/il/doc/circular/2024-08-04/2024-25-tashpah-01/!main#art_1" />
+          <repo:citedBy href="/akn/il/doc/circular/2025-06-18/2025-26-tashpo-01/!main#art_1" />
+        </repo:corpus>
+      </proprietary>
+    </meta>
+    <header repo:from="grammar/judgments.toml">
+      <p><courtType refersTo="#court">בית המשפט העליון בשבתו כבית משפט גבוה לצדק</courtType>
+      </p>
+      <p><docNumber>בג"ץ 148/18</docNumber>
+      </p>
+      <p><party refersTo="#wizo" as="#petitioner">ויצ"ו</party>
+      </p>
+      <p><party refersTo="#moe" as="#respondent">משרד החינוך</party>
+      </p>
+    </header>
+    <judgmentBody>
+      <introduction>
+        <hcontainer eId="hc_1" name="text" repo:empty="true" />
+      </introduction>
+    </judgmentBody>
+  </judgment>
+</akomaNtoso>
